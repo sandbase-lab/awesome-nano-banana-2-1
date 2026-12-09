@@ -1,6 +1,6 @@
 {
   "slug": "nano-banana-2-1",
-  "synced_at": "2026-12-08T14:35:20.007Z",
+  "synced_at": "2026-12-09T21:13:39.793Z",
   "sources": [
     {
       "key": "x-direct",
@@ -11,8 +11,8 @@
     }
   ],
   "categories": {
-    "other": 34,
-    "portrait": 23
+    "other": 40,
+    "portrait": 25
   },
   "items": [
     {
@@ -2099,6 +2099,322 @@
         "note": {
           "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
           "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2130335900798222386-body-prompt",
+      "title": "Image prompt by @ozansihay",
+      "title_zh": "@ozansihay 分享的图片提示词",
+      "category": "other",
+      "prompt": "Kemeraltı'nda bir çay ocağında 60 yaşlarında bir çaycının elleri yakın plan. Sağ elinin parmakları arasında 2 dolu ince belli bardak taşıyor, bardakların tabakları yok. Sol eliyle demliği eğip üçüncü bardağa çay dolduruyor, buhar yükseliyor. Elde yaşlılık lekeleri, bir yüzük, nasırlı parmak uçları. 85mm lens, f/2, sığ alan derinliği. Arkadan gelen ışıkla buhar parlıyor, ocak ateşinin turuncu yan ışığı. Palet: bakır, demli çay kırmızısı, isli siyah.",
+      "images": [
+        "/lab/media/prompts/blobs/fc03ec78d4b4a843092dd3932e791bfbbf18ba0b2eac9dbc4248c7604633cb61.jpg",
+        "/lab/media/prompts/blobs/83f6d76501c3a9b104a3f618c8f1e50e33910589ddbfafffd1dc6d3040c8faec.jpg",
+        "/lab/media/prompts/blobs/c6c8be57fc8413e753ad971be02c7555e7313a5624f761738a967dd231d472f7.jpg"
+      ],
+      "author": "ozansihay",
+      "source_url": "https://x.com/ozansihay/status/2130335900798222386",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2130335900798222386",
+        "published_at": "Tue Dec 08 16:17:13 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "Nano Banana 3 - Nano Banana 2.1 - GPT Image 2.6",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "a29e1771395747c8740215ff5033269ef0fccfbf534a3ec2c70e0883d701b92e",
+        "run_id": "a67b65d0-ce05-4353-903a-7c4937669862",
+        "raw_sha256": "e37093dc16db566548f575c693e4307608afd1c6d6f4f808081a5f7313180d15",
+        "result_media_ids": [
+          "2130335834733772800",
+          "2130335858620284928",
+          "2130335881084944384"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2130337478460469424-body-prompt",
+      "title": "Image prompt by @ozansihay",
+      "title_zh": "@ozansihay 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "Use the uploaded photo as the only identity reference: keep his exact face, bone structure, nose, eye shape, eyebrows, hairline, beard pattern, skin tone and skin texture. No beautifying, no age change, calm natural expression.\nTight close-up of him sitting alone at a kitchen table after midnight, looking slightly off-camera, lost in thought. 85mm lens, f/1.8, eye-level, face filling the upper two thirds of the frame. Single bare tungsten bulb above and camera-left at 2800K creating a clear Rembrandt triangle on the shadow cheek, key-to-fill ratio 8:1, no fill light, background falling into deep shadow. Warm amber skin against near-black olive shadows. Shot on Kodak Vision3 500T, visible fine grain, slight halation around the bulb highlight, real skin pores, no retouching. Aspect ratio 3:4, vertical.",
+      "images": [
+        "/lab/media/prompts/blobs/39ff5aff84565b9ea2f6e7c740c083ea4d8968db7caf55c1a975bfe425d9253f.jpg",
+        "/lab/media/prompts/blobs/23c69dbd34f7f26b671efccc831afb116723329afa7d9f76a3cc93d25bb22e61.jpg",
+        "/lab/media/prompts/blobs/7597347c6cab12c62df96a95918999a2d50cafae81c1a648937f776dd2ea1db8.jpg",
+        "/lab/media/prompts/blobs/568f4d8702e94c53a66e0a7313d188dc392fb448f2b42d181c3f685df3f5a275.jpg"
+      ],
+      "author": "ozansihay",
+      "source_url": "https://x.com/ozansihay/status/2130337478460469424",
+      "via": "x-direct",
+      "has_slots": false,
+      "needs_input": true,
+      "provenance": {
+        "type": "x",
+        "post_id": "2130337478460469424",
+        "published_at": "Tue Dec 08 16:23:29 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "Nano Banana 3 - Nano Banana 2.1 - Nano Banana Pro - GPT Image 2.6",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "b8c3cb07126ca7a591477d1618ec002f3c0cc58ccdac01f417f637032ac7f6f7",
+        "run_id": "4e56e5d5-bdb0-4359-a901-e65464322056",
+        "raw_sha256": "4323e958744682aa0a5516706522e9e8995ac385ddeddbbdff28600635290616",
+        "result_media_ids": [
+          "2130337226139549696",
+          "2130337251296985088",
+          "2130337427596156928",
+          "2130337439289921537"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example. The prompt needs an uploaded reference image that the author did not include here.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。 提示词需上传参考图，原帖未附带该图。"
+        }
+      }
+    },
+    {
+      "id": "2130340076517261519-body-prompt",
+      "title": "Image prompt by @ozansihay",
+      "title_zh": "@ozansihay 分享的图片提示词",
+      "category": "other",
+      "prompt": "Üstten çekilmiş (flat lay) ahşap bir tepside tam 7 Türk kahvesi fincanı, tek sıra halinde dizili. Soldan 3. fincan ters kapatılmış, fal için bırakılmış. Soldan 5. fincanın tabağında 2 lokum var. En sağdaki fincanın kulpu sola bakıyor, diğerlerinin hepsi sağa. Tepside kaşık yok. 50mm lens, tam tepeden 90 derece. Yumuşak, gölgesiz softbox ışığı. Palet: ceviz kahvesi, kirli beyaz porselen, lokumda pudra pembesi.",
+      "images": [
+        "/lab/media/prompts/blobs/501b49f2a62af16c243bd668c7f40edba8cacb8febeafdd6dce3293f3930b426.jpg",
+        "/lab/media/prompts/blobs/45ddc57bf723199e7dec5460b6f28667e8c5fefbcb7f3057c0abc15ba9169a36.jpg",
+        "/lab/media/prompts/blobs/e5c01b85b43a314f1bd2bdde9a5c294081bc313ee1d360cfe9f099eaad89d7eb.jpg",
+        "/lab/media/prompts/blobs/f47b1c1d1b0159a8044f744c535f7d16c347ca5b0fd6b2913f91da087fe41bf3.jpg"
+      ],
+      "author": "ozansihay",
+      "source_url": "https://x.com/ozansihay/status/2130340076517261519",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2130340076517261519",
+        "published_at": "Tue Dec 08 16:33:48 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "Nano Banana 3 - Nano Banana 2.1 - Nano Banana Pro - GPT Image 2.6",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "9a897a04175435b1e22809a9e45fe3dc3d0b7b34af72fce762acb83546ec1f2c",
+        "run_id": "a0799670-9487-486b-bba2-8dc07a0c399a",
+        "raw_sha256": "71f95a893bbe5c365f80c9b14e4b866fb629b0744c8d0296e0935890c0144edf",
+        "result_media_ids": [
+          "2130339907730104320",
+          "2130339934607122432",
+          "2130339972477566976",
+          "2130339997748264961"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2130396488702279895-body-prompt",
+      "title": "Nano Banana 2.1 work by @HEP_26",
+      "title_zh": "@HEP_26 的 Nano Banana 2.1 作品",
+      "category": "other",
+      "prompt": "",
+      "images": [
+        "/lab/media/prompts/blobs/1c5e623ee9c2e385f085949fa71ef4ce964bac9e46baba8f69d99be5c05d4e27.jpg",
+        "/lab/media/prompts/blobs/ec617096bdbcf4c1dcec13b61bd68afc18456c1d38b31f2e6ccb9ab3b02a1ccc.jpg"
+      ],
+      "author": "HEP_26",
+      "source_url": "https://x.com/HEP_26/status/2130396488702279895",
+      "via": "x-direct",
+      "has_slots": false,
+      "prompt_unavailable": true,
+      "provenance": {
+        "type": "x",
+        "post_id": "2130396488702279895",
+        "published_at": "Tue Dec 08 20:17:58 +0000 2026",
+        "prompt_source": "none",
+        "model_claim": "Let's see who can guess which one is Nano Banana 2.1 and which one is Nano Banana 3.",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "none-single-v3",
+        "source_text_sha256": "91d5bbf100d9879fb0e3a3aade425d6c343801233ad68b384bd7dbb889bb34ba",
+        "run_id": "f67ddddc-f457-4e05-9d6e-d10ef8713bdd",
+        "raw_sha256": "01eec0835eed6eed8770617935cd598b6a2a8f083f43503dcd302ae7e42b03e0",
+        "result_media_ids": [
+          "2130395740249673729",
+          "2130395757140160512"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed: the author showed a Nano Banana 2.1 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.",
+          "zh-CN": "自动收录：作者展示了 Nano Banana 2.1 的结果但未公开提示词。模型归属依据作者声明；SandBase 尚未复跑此示例。 作者未公开提示词，仅作为作品示例展示。"
+        }
+      }
+    },
+    {
+      "id": "2130415468095955172-body-prompt",
+      "title": "Image prompt by @kaanakz",
+      "title_zh": "@kaanakz 分享的图片提示词",
+      "category": "other",
+      "prompt": "CGI, 3D render, perfect skin, plastic, beauty filter, symmetrical, studio lighting, fake, artificial, dead eyes, model pose, photoshoot, airbrushed, makeup mask, cartoonish.",
+      "images": [
+        "/lab/media/prompts/blobs/bc04d0dd0254331976a68785d915aee34b95704236c15aad3c5960e6d4dac02d.jpg",
+        "/lab/media/prompts/blobs/faa0a6559c592e05a99f97cdd64eedcbb561ecc1e3cbc9aabd09ae65f058b5b8.jpg",
+        "/lab/media/prompts/blobs/bdbc4e1d815ef777aa8c81030410956eec8a5b83094d5caf9a49c23cd493ea4b.jpg",
+        "/lab/media/prompts/blobs/1afcd086383082808551b4fc3b65b82688656e76d018a87d6a4754322b5c8153.jpg",
+        "/lab/media/prompts/blobs/fdfa34eed75cff75a71405a59a04291229b80d702971b43bf65f15e3d0739453.jpg"
+      ],
+      "author": "kaanakz",
+      "source_url": "https://x.com/kaanakz/status/2130415468095955172",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2130415468095955172",
+        "published_at": "Tue Dec 08 21:33:23 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "Nano Banana 2.1,",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "a216ecdbe6ebcc4e47701ab1ec083588379dd070f77c6b2457b7f343e6e9a689",
+        "run_id": "1a3b6315-a892-4969-a57a-cedd3fc892d7",
+        "raw_sha256": "405758fbd30c255e831d4a8edfc1d6b6f5a90446c30ced130f5ee0f216205a1b",
+        "result_media_ids": [
+          "2130411621637926913",
+          "2130412214301413376",
+          "2130414201994657792",
+          "2130414319900774400",
+          "2130414642425966592"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2130513738319212678-body-prompt",
+      "title": "Image prompt by @MaddieSmitxfs1",
+      "title_zh": "@MaddieSmitxfs1 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "一张千禧年 中国学生放学图片  \n\n放大和细节还有氛围上我觉得gpt image2比image2.6要好的多啊..\n\n不得不说Seedream5.5的人物成像效果和光线太顶了，有种自然又精致的质感！\n\nNanobanana 2.1 还是有股滤镜味，放大看就能看到故意的噪点和人脸涂抹感，期待一手Nanobanana 3",
+      "images": [
+        "/lab/media/prompts/blobs/01a93388dfaa61085f1992af2591600c70beb65e9013108383951e35a4593db3.jpg"
+      ],
+      "author": "MaddieSmitxfs1",
+      "source_url": "https://x.com/MaddieSmitxfs1/status/2130513738319212678",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2130513738319212678",
+        "published_at": "Wed Dec 09 04:03:52 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "图三：Nano banana 2.1",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-comparison-v3",
+        "source_text_sha256": "030df073e523eeb5f9807b7d23a2ea6a63235f9fada0084fcec4104c5acecf18",
+        "run_id": "7aa38665-e071-49cb-b4d3-62f7652e1ec8",
+        "raw_sha256": "d587b2bc38a99029d14593def9a8002def99eeaab9ec429c853f11926db15cef",
+        "result_media_ids": [
+          "2130511216728793088"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example. This is a side-by-side comparison; only the first image (labelled 2.1) is shown.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。 本帖为左右对比，仅展示作者标注为 2.1 的第一张。"
+        }
+      }
+    },
+    {
+      "id": "2130634116823650517-body-prompt",
+      "title": "Nano Banana 2.1 work by @Sumi_Jackie",
+      "title_zh": "@Sumi_Jackie 的 Nano Banana 2.1 作品",
+      "category": "other",
+      "prompt": "",
+      "images": [
+        "/lab/media/prompts/blobs/f59031c40454d4e45c4c02eee9e8113501446a50d253bce4dee1a282d9580dae.jpg"
+      ],
+      "author": "Sumi_Jackie",
+      "source_url": "https://x.com/Sumi_Jackie/status/2130634116823650517",
+      "via": "x-direct",
+      "has_slots": false,
+      "prompt_unavailable": true,
+      "provenance": {
+        "type": "x",
+        "post_id": "2130634116823650517",
+        "published_at": "Wed Dec 09 12:02:13 +0000 2026",
+        "prompt_source": "none",
+        "model_claim": "I ran the same prompt on three models: Nano Banana 2.1, Nano Banana 3, and Seedream 5.5.",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "none-single-v3",
+        "source_text_sha256": "6bc0a90bbafca2c20cf80c36ded806b1abb6a01c242a5f7715e998739ddbdb96",
+        "run_id": "03e36a4e-ce7f-4cc5-b5b4-a2557589071c",
+        "raw_sha256": "663f79f2a97eb45aa1b24209e77e68d5c6194ab1783b300fbef854a81250566a",
+        "result_media_ids": [
+          "2130634073534271489"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed: the author showed a Nano Banana 2.1 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.",
+          "zh-CN": "自动收录：作者展示了 Nano Banana 2.1 的结果但未公开提示词。模型归属依据作者声明；SandBase 尚未复跑此示例。 作者未公开提示词，仅作为作品示例展示。"
+        }
+      }
+    },
+    {
+      "id": "2130724296888639493-body-prompt",
+      "title": "Nano Banana 2.1 work by @studiorouter",
+      "title_zh": "@studiorouter 的 Nano Banana 2.1 作品",
+      "category": "other",
+      "prompt": "",
+      "images": [
+        "/lab/media/prompts/blobs/f5f3dc426b372385f65db068237b4b58c1e67781b01a15c71a80a9d80e9fb318.jpg",
+        "/lab/media/prompts/blobs/cb8c5da9e514f7f381078d1cc8e6f010a7729e2af34895670f48d6283e71a7b7.jpg",
+        "/lab/media/prompts/blobs/f4e115226e1e91c314fa54db5f47c1d0a9f53765510e4001c6928dc36a56c9e1.jpg",
+        "/lab/media/prompts/blobs/f921e918cec37e0dc858fff71e515107a1db824a825b5a8647f24f2c68aeffd0.jpg"
+      ],
+      "author": "studiorouter",
+      "source_url": "https://x.com/studiorouter/status/2130724296888639493",
+      "via": "x-direct",
+      "has_slots": false,
+      "prompt_unavailable": true,
+      "provenance": {
+        "type": "x",
+        "post_id": "2130724296888639493",
+        "published_at": "Wed Dec 09 18:00:33 +0000 2026",
+        "prompt_source": "none",
+        "model_claim": "&gt; Nano Banana 2.1",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "none-single-v3",
+        "source_text_sha256": "314e8e8998d4fb86c39c851edbb43876dcae9e8e41e0aec14a111340ccf21cba",
+        "run_id": "0e6e7330-bdf0-4ccf-ba70-855688df6ddb",
+        "raw_sha256": "1e7257237dd1f8a0e568be55e8b56f778b3e1f2bc6eeba6902a64d39ccc19f0d",
+        "result_media_ids": [
+          "2130723534879997952",
+          "2130723548666675200",
+          "2130723556879163392",
+          "2130723565544644608"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed: the author showed a Nano Banana 2.1 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.",
+          "zh-CN": "自动收录：作者展示了 Nano Banana 2.1 的结果但未公开提示词。模型归属依据作者声明；SandBase 尚未复跑此示例。 作者未公开提示词，仅作为作品示例展示。"
         }
       }
     }

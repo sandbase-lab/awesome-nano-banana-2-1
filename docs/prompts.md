@@ -966,3 +966,86 @@ Automatically indexed from a photo/GIF post with an explicit prompt. Model attri
 ```text
 Centered in a medium street-style portrait from the mid-thigh up, a young man stands upright facing the camera directly with level shoulders and a slight casual lean. He has medium-short, wavy dark brown hair reaching his ear-tops and nape, styled with an off-center natural part, matte finish, and loose flyaways. Behind slim silver-framed dark oval sunglasses, he holds a confident, guarded gaze with relaxed eyebrows and a closed, neutral mouth. He wears an open oversized charcoal gray-brown double-breasted blazer with faint plaid over a crisp white crew-neck t-shirt, paired with a dark brown leather belt, washed blue jeans, and a gold link watch on his left wrist, with both relaxed hands tucked into his front jeans pockets and thumbs resting along the rims. Positioned closely against an outdoor Milanese street backdrop, he stands in front of a vertically ribbed, cool industrial gray corrugated metal garage shutter showing minor scuffs, vertical seams, and light dust near the base, flanked on the far right by a white painted concrete wall corner. Soft, diffused natural daylight from an overcast sky illuminates the scene evenly from above and the front, creating low-to-medium contrast with soft gray shadows under his chin and within the blazer folds, preserved highlights across his shirt, cheekbones, gold watch, and metal ridges, and a cool-neutral palette accented by signal red. Captured as a tack-sharp digital photograph in a 1990s minimalist European editorial style using a 35mm or 50mm lens at f/5.6 to f/8 for deep focus, it features minimal digital noise, natural skin tones, and subtle neutral-cool post-processing, framed in a 4:5 aspect ratio.
 ```
+
+## [Image prompt by @ozansihay](https://www.sandbase.ai/lab/prompts/nano-banana-2-1/2130335900798222386-body-prompt)
+
+[@ozansihay](https://x.com/ozansihay/status/2130335900798222386)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+Kemeraltı'nda bir çay ocağında 60 yaşlarında bir çaycının elleri yakın plan. Sağ elinin parmakları arasında 2 dolu ince belli bardak taşıyor, bardakların tabakları yok. Sol eliyle demliği eğip üçüncü bardağa çay dolduruyor, buhar yükseliyor. Elde yaşlılık lekeleri, bir yüzük, nasırlı parmak uçları. 85mm lens, f/2, sığ alan derinliği. Arkadan gelen ışıkla buhar parlıyor, ocak ateşinin turuncu yan ışığı. Palet: bakır, demli çay kırmızısı, isli siyah.
+```
+
+## [Image prompt by @ozansihay](https://www.sandbase.ai/lab/prompts/nano-banana-2-1/2130337478460469424-body-prompt)
+
+[@ozansihay](https://x.com/ozansihay/status/2130337478460469424)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example. The prompt needs an uploaded reference image that the author did not include here.
+
+```text
+Use the uploaded photo as the only identity reference: keep his exact face, bone structure, nose, eye shape, eyebrows, hairline, beard pattern, skin tone and skin texture. No beautifying, no age change, calm natural expression.
+Tight close-up of him sitting alone at a kitchen table after midnight, looking slightly off-camera, lost in thought. 85mm lens, f/1.8, eye-level, face filling the upper two thirds of the frame. Single bare tungsten bulb above and camera-left at 2800K creating a clear Rembrandt triangle on the shadow cheek, key-to-fill ratio 8:1, no fill light, background falling into deep shadow. Warm amber skin against near-black olive shadows. Shot on Kodak Vision3 500T, visible fine grain, slight halation around the bulb highlight, real skin pores, no retouching. Aspect ratio 3:4, vertical.
+```
+
+This prompt requires a reference input that is not provided here. Supply your own authorized material.
+
+## [Image prompt by @ozansihay](https://www.sandbase.ai/lab/prompts/nano-banana-2-1/2130340076517261519-body-prompt)
+
+[@ozansihay](https://x.com/ozansihay/status/2130340076517261519)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+Üstten çekilmiş (flat lay) ahşap bir tepside tam 7 Türk kahvesi fincanı, tek sıra halinde dizili. Soldan 3. fincan ters kapatılmış, fal için bırakılmış. Soldan 5. fincanın tabağında 2 lokum var. En sağdaki fincanın kulpu sola bakıyor, diğerlerinin hepsi sağa. Tepside kaşık yok. 50mm lens, tam tepeden 90 derece. Yumuşak, gölgesiz softbox ışığı. Palet: ceviz kahvesi, kirli beyaz porselen, lokumda pudra pembesi.
+```
+
+## [Nano Banana 2.1 work by @HEP\_26](https://www.sandbase.ai/lab/prompts/nano-banana-2-1/2130396488702279895-body-prompt)
+
+[@HEP_26](https://x.com/HEP_26/status/2130396488702279895)
+
+Automatically indexed: the author showed a Nano Banana 2.1 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.
+
+**Work example: no prompt shared by the author.**
+
+## [Image prompt by @kaanakz](https://www.sandbase.ai/lab/prompts/nano-banana-2-1/2130415468095955172-body-prompt)
+
+[@kaanakz](https://x.com/kaanakz/status/2130415468095955172)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+CGI, 3D render, perfect skin, plastic, beauty filter, symmetrical, studio lighting, fake, artificial, dead eyes, model pose, photoshoot, airbrushed, makeup mask, cartoonish.
+```
+
+## [Image prompt by @MaddieSmitxfs1](https://www.sandbase.ai/lab/prompts/nano-banana-2-1/2130513738319212678-body-prompt)
+
+[@MaddieSmitxfs1](https://x.com/MaddieSmitxfs1/status/2130513738319212678)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example. This is a side-by-side comparison; only the first image \(labelled 2.1\) is shown.
+
+```text
+一张千禧年 中国学生放学图片  
+
+放大和细节还有氛围上我觉得gpt image2比image2.6要好的多啊..
+
+不得不说Seedream5.5的人物成像效果和光线太顶了，有种自然又精致的质感！
+
+Nanobanana 2.1 还是有股滤镜味，放大看就能看到故意的噪点和人脸涂抹感，期待一手Nanobanana 3
+```
+
+## [Nano Banana 2.1 work by @Sumi\_Jackie](https://www.sandbase.ai/lab/prompts/nano-banana-2-1/2130634116823650517-body-prompt)
+
+[@Sumi_Jackie](https://x.com/Sumi_Jackie/status/2130634116823650517)
+
+Automatically indexed: the author showed a Nano Banana 2.1 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.
+
+**Work example: no prompt shared by the author.**
+
+## [Nano Banana 2.1 work by @studiorouter](https://www.sandbase.ai/lab/prompts/nano-banana-2-1/2130724296888639493-body-prompt)
+
+[@studiorouter](https://x.com/studiorouter/status/2130724296888639493)
+
+Automatically indexed: the author showed a Nano Banana 2.1 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.
+
+**Work example: no prompt shared by the author.**

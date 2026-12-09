@@ -4,7 +4,7 @@ English · [简体中文](README.zh-CN.md)
 
 Images, animations and original prompts from X creators, curated by [SandBase Lab](https://www.sandbase.ai/lab/prompts/nano-banana-2-1).
 
-**57 examples: 41 prompts · 16 work examples** · Lab snapshot: 2026-12-08T14:35:20.007Z.
+**65 examples: 46 prompts · 19 work examples** · Lab snapshot: 2026-12-09T21:13:39.793Z.
 
 Model attribution follows the original creator’s claim. The variant may be unknown; SandBase has not rerun these examples. Images and prompts remain their creators’ work.
 
@@ -1124,6 +1124,121 @@ Automatically indexed from a photo/GIF post with an explicit prompt. Model attri
 ```text
 Centered in a medium street-style portrait from the mid-thigh up, a young man stands upright facing the camera directly with level shoulders and a slight casual lean. He has medium-short, wavy dark brown hair reaching his ear-tops and nape, styled with an off-center natural part, matte finish, and loose flyaways. Behind slim silver-framed dark oval sunglasses, he holds a confident, guarded gaze with relaxed eyebrows and a closed, neutral mouth. He wears an open oversized charcoal gray-brown double-breasted blazer with faint plaid over a crisp white crew-neck t-shirt, paired with a dark brown leather belt, washed blue jeans, and a gold link watch on his left wrist, with both relaxed hands tucked into his front jeans pockets and thumbs resting along the rims. Positioned closely against an outdoor Milanese street backdrop, he stands in front of a vertically ribbed, cool industrial gray corrugated metal garage shutter showing minor scuffs, vertical seams, and light dust near the base, flanked on the far right by a white painted concrete wall corner. Soft, diffused natural daylight from an overcast sky illuminates the scene evenly from above and the front, creating low-to-medium contrast with soft gray shadows under his chin and within the blazer folds, preserved highlights across his shirt, cheekbones, gold watch, and metal ridges, and a cool-neutral palette accented by signal red. Captured as a tack-sharp digital photograph in a 1990s minimalist European editorial style using a 35mm or 50mm lens at f/5.6 to f/8 for deep focus, it features minimal digital noise, natural skin tones, and subtle neutral-cool post-processing, framed in a 4:5 aspect ratio.
 ```
+
+## [Image prompt by @ozansihay](https://www.sandbase.ai/lab/prompts/nano-banana-2-1/2130335900798222386-body-prompt)
+
+[@ozansihay](https://x.com/ozansihay/status/2130335900798222386)
+
+[![Image prompt by @ozansihay](https://www.sandbase.ai/lab/media/prompts/blobs/fc03ec78d4b4a843092dd3932e791bfbbf18ba0b2eac9dbc4248c7604633cb61.jpg)](https://www.sandbase.ai/lab/prompts/nano-banana-2-1/2130335900798222386-body-prompt)
+[![Image prompt by @ozansihay](https://www.sandbase.ai/lab/media/prompts/blobs/83f6d76501c3a9b104a3f618c8f1e50e33910589ddbfafffd1dc6d3040c8faec.jpg)](https://www.sandbase.ai/lab/prompts/nano-banana-2-1/2130335900798222386-body-prompt)
+[![Image prompt by @ozansihay](https://www.sandbase.ai/lab/media/prompts/blobs/c6c8be57fc8413e753ad971be02c7555e7313a5624f761738a967dd231d472f7.jpg)](https://www.sandbase.ai/lab/prompts/nano-banana-2-1/2130335900798222386-body-prompt)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+Kemeraltı'nda bir çay ocağında 60 yaşlarında bir çaycının elleri yakın plan. Sağ elinin parmakları arasında 2 dolu ince belli bardak taşıyor, bardakların tabakları yok. Sol eliyle demliği eğip üçüncü bardağa çay dolduruyor, buhar yükseliyor. Elde yaşlılık lekeleri, bir yüzük, nasırlı parmak uçları. 85mm lens, f/2, sığ alan derinliği. Arkadan gelen ışıkla buhar parlıyor, ocak ateşinin turuncu yan ışığı. Palet: bakır, demli çay kırmızısı, isli siyah.
+```
+
+## [Image prompt by @ozansihay](https://www.sandbase.ai/lab/prompts/nano-banana-2-1/2130337478460469424-body-prompt)
+
+[@ozansihay](https://x.com/ozansihay/status/2130337478460469424)
+
+[![Image prompt by @ozansihay](https://www.sandbase.ai/lab/media/prompts/blobs/39ff5aff84565b9ea2f6e7c740c083ea4d8968db7caf55c1a975bfe425d9253f.jpg)](https://www.sandbase.ai/lab/prompts/nano-banana-2-1/2130337478460469424-body-prompt)
+[![Image prompt by @ozansihay](https://www.sandbase.ai/lab/media/prompts/blobs/23c69dbd34f7f26b671efccc831afb116723329afa7d9f76a3cc93d25bb22e61.jpg)](https://www.sandbase.ai/lab/prompts/nano-banana-2-1/2130337478460469424-body-prompt)
+[![Image prompt by @ozansihay](https://www.sandbase.ai/lab/media/prompts/blobs/7597347c6cab12c62df96a95918999a2d50cafae81c1a648937f776dd2ea1db8.jpg)](https://www.sandbase.ai/lab/prompts/nano-banana-2-1/2130337478460469424-body-prompt)
+[![Image prompt by @ozansihay](https://www.sandbase.ai/lab/media/prompts/blobs/568f4d8702e94c53a66e0a7313d188dc392fb448f2b42d181c3f685df3f5a275.jpg)](https://www.sandbase.ai/lab/prompts/nano-banana-2-1/2130337478460469424-body-prompt)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example. The prompt needs an uploaded reference image that the author did not include here.
+
+```text
+Use the uploaded photo as the only identity reference: keep his exact face, bone structure, nose, eye shape, eyebrows, hairline, beard pattern, skin tone and skin texture. No beautifying, no age change, calm natural expression.
+Tight close-up of him sitting alone at a kitchen table after midnight, looking slightly off-camera, lost in thought. 85mm lens, f/1.8, eye-level, face filling the upper two thirds of the frame. Single bare tungsten bulb above and camera-left at 2800K creating a clear Rembrandt triangle on the shadow cheek, key-to-fill ratio 8:1, no fill light, background falling into deep shadow. Warm amber skin against near-black olive shadows. Shot on Kodak Vision3 500T, visible fine grain, slight halation around the bulb highlight, real skin pores, no retouching. Aspect ratio 3:4, vertical.
+```
+
+This prompt requires a reference input that is not provided here. Supply your own authorized material.
+
+## [Image prompt by @ozansihay](https://www.sandbase.ai/lab/prompts/nano-banana-2-1/2130340076517261519-body-prompt)
+
+[@ozansihay](https://x.com/ozansihay/status/2130340076517261519)
+
+[![Image prompt by @ozansihay](https://www.sandbase.ai/lab/media/prompts/blobs/501b49f2a62af16c243bd668c7f40edba8cacb8febeafdd6dce3293f3930b426.jpg)](https://www.sandbase.ai/lab/prompts/nano-banana-2-1/2130340076517261519-body-prompt)
+[![Image prompt by @ozansihay](https://www.sandbase.ai/lab/media/prompts/blobs/45ddc57bf723199e7dec5460b6f28667e8c5fefbcb7f3057c0abc15ba9169a36.jpg)](https://www.sandbase.ai/lab/prompts/nano-banana-2-1/2130340076517261519-body-prompt)
+[![Image prompt by @ozansihay](https://www.sandbase.ai/lab/media/prompts/blobs/e5c01b85b43a314f1bd2bdde9a5c294081bc313ee1d360cfe9f099eaad89d7eb.jpg)](https://www.sandbase.ai/lab/prompts/nano-banana-2-1/2130340076517261519-body-prompt)
+[![Image prompt by @ozansihay](https://www.sandbase.ai/lab/media/prompts/blobs/f47b1c1d1b0159a8044f744c535f7d16c347ca5b0fd6b2913f91da087fe41bf3.jpg)](https://www.sandbase.ai/lab/prompts/nano-banana-2-1/2130340076517261519-body-prompt)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+Üstten çekilmiş (flat lay) ahşap bir tepside tam 7 Türk kahvesi fincanı, tek sıra halinde dizili. Soldan 3. fincan ters kapatılmış, fal için bırakılmış. Soldan 5. fincanın tabağında 2 lokum var. En sağdaki fincanın kulpu sola bakıyor, diğerlerinin hepsi sağa. Tepside kaşık yok. 50mm lens, tam tepeden 90 derece. Yumuşak, gölgesiz softbox ışığı. Palet: ceviz kahvesi, kirli beyaz porselen, lokumda pudra pembesi.
+```
+
+## [Nano Banana 2.1 work by @HEP\_26](https://www.sandbase.ai/lab/prompts/nano-banana-2-1/2130396488702279895-body-prompt)
+
+[@HEP_26](https://x.com/HEP_26/status/2130396488702279895)
+
+[![Nano Banana 2.1 work by @HEP\_26](https://www.sandbase.ai/lab/media/prompts/blobs/1c5e623ee9c2e385f085949fa71ef4ce964bac9e46baba8f69d99be5c05d4e27.jpg)](https://www.sandbase.ai/lab/prompts/nano-banana-2-1/2130396488702279895-body-prompt)
+[![Nano Banana 2.1 work by @HEP\_26](https://www.sandbase.ai/lab/media/prompts/blobs/ec617096bdbcf4c1dcec13b61bd68afc18456c1d38b31f2e6ccb9ab3b02a1ccc.jpg)](https://www.sandbase.ai/lab/prompts/nano-banana-2-1/2130396488702279895-body-prompt)
+
+Automatically indexed: the author showed a Nano Banana 2.1 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.
+
+**Work example: no prompt shared by the author.**
+
+## [Image prompt by @kaanakz](https://www.sandbase.ai/lab/prompts/nano-banana-2-1/2130415468095955172-body-prompt)
+
+[@kaanakz](https://x.com/kaanakz/status/2130415468095955172)
+
+[![Image prompt by @kaanakz](https://www.sandbase.ai/lab/media/prompts/blobs/bc04d0dd0254331976a68785d915aee34b95704236c15aad3c5960e6d4dac02d.jpg)](https://www.sandbase.ai/lab/prompts/nano-banana-2-1/2130415468095955172-body-prompt)
+[![Image prompt by @kaanakz](https://www.sandbase.ai/lab/media/prompts/blobs/faa0a6559c592e05a99f97cdd64eedcbb561ecc1e3cbc9aabd09ae65f058b5b8.jpg)](https://www.sandbase.ai/lab/prompts/nano-banana-2-1/2130415468095955172-body-prompt)
+[![Image prompt by @kaanakz](https://www.sandbase.ai/lab/media/prompts/blobs/bdbc4e1d815ef777aa8c81030410956eec8a5b83094d5caf9a49c23cd493ea4b.jpg)](https://www.sandbase.ai/lab/prompts/nano-banana-2-1/2130415468095955172-body-prompt)
+[![Image prompt by @kaanakz](https://www.sandbase.ai/lab/media/prompts/blobs/1afcd086383082808551b4fc3b65b82688656e76d018a87d6a4754322b5c8153.jpg)](https://www.sandbase.ai/lab/prompts/nano-banana-2-1/2130415468095955172-body-prompt)
+[![Image prompt by @kaanakz](https://www.sandbase.ai/lab/media/prompts/blobs/fdfa34eed75cff75a71405a59a04291229b80d702971b43bf65f15e3d0739453.jpg)](https://www.sandbase.ai/lab/prompts/nano-banana-2-1/2130415468095955172-body-prompt)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+CGI, 3D render, perfect skin, plastic, beauty filter, symmetrical, studio lighting, fake, artificial, dead eyes, model pose, photoshoot, airbrushed, makeup mask, cartoonish.
+```
+
+## [Image prompt by @MaddieSmitxfs1](https://www.sandbase.ai/lab/prompts/nano-banana-2-1/2130513738319212678-body-prompt)
+
+[@MaddieSmitxfs1](https://x.com/MaddieSmitxfs1/status/2130513738319212678)
+
+[![Image prompt by @MaddieSmitxfs1](https://www.sandbase.ai/lab/media/prompts/blobs/01a93388dfaa61085f1992af2591600c70beb65e9013108383951e35a4593db3.jpg)](https://www.sandbase.ai/lab/prompts/nano-banana-2-1/2130513738319212678-body-prompt)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example. This is a side-by-side comparison; only the first image \(labelled 2.1\) is shown.
+
+```text
+一张千禧年 中国学生放学图片  
+
+放大和细节还有氛围上我觉得gpt image2比image2.6要好的多啊..
+
+不得不说Seedream5.5的人物成像效果和光线太顶了，有种自然又精致的质感！
+
+Nanobanana 2.1 还是有股滤镜味，放大看就能看到故意的噪点和人脸涂抹感，期待一手Nanobanana 3
+```
+
+## [Nano Banana 2.1 work by @Sumi\_Jackie](https://www.sandbase.ai/lab/prompts/nano-banana-2-1/2130634116823650517-body-prompt)
+
+[@Sumi_Jackie](https://x.com/Sumi_Jackie/status/2130634116823650517)
+
+[![Nano Banana 2.1 work by @Sumi\_Jackie](https://www.sandbase.ai/lab/media/prompts/blobs/f59031c40454d4e45c4c02eee9e8113501446a50d253bce4dee1a282d9580dae.jpg)](https://www.sandbase.ai/lab/prompts/nano-banana-2-1/2130634116823650517-body-prompt)
+
+Automatically indexed: the author showed a Nano Banana 2.1 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.
+
+**Work example: no prompt shared by the author.**
+
+## [Nano Banana 2.1 work by @studiorouter](https://www.sandbase.ai/lab/prompts/nano-banana-2-1/2130724296888639493-body-prompt)
+
+[@studiorouter](https://x.com/studiorouter/status/2130724296888639493)
+
+[![Nano Banana 2.1 work by @studiorouter](https://www.sandbase.ai/lab/media/prompts/blobs/f5f3dc426b372385f65db068237b4b58c1e67781b01a15c71a80a9d80e9fb318.jpg)](https://www.sandbase.ai/lab/prompts/nano-banana-2-1/2130724296888639493-body-prompt)
+[![Nano Banana 2.1 work by @studiorouter](https://www.sandbase.ai/lab/media/prompts/blobs/cb8c5da9e514f7f381078d1cc8e6f010a7729e2af34895670f48d6283e71a7b7.jpg)](https://www.sandbase.ai/lab/prompts/nano-banana-2-1/2130724296888639493-body-prompt)
+[![Nano Banana 2.1 work by @studiorouter](https://www.sandbase.ai/lab/media/prompts/blobs/f4e115226e1e91c314fa54db5f47c1d0a9f53765510e4001c6928dc36a56c9e1.jpg)](https://www.sandbase.ai/lab/prompts/nano-banana-2-1/2130724296888639493-body-prompt)
+[![Nano Banana 2.1 work by @studiorouter](https://www.sandbase.ai/lab/media/prompts/blobs/f921e918cec37e0dc858fff71e515107a1db824a825b5a8647f24f2c68aeffd0.jpg)](https://www.sandbase.ai/lab/prompts/nano-banana-2-1/2130724296888639493-body-prompt)
+
+Automatically indexed: the author showed a Nano Banana 2.1 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.
+
+**Work example: no prompt shared by the author.**
 
 ## Contributing and rights
 
