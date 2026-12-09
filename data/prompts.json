@@ -1,0 +1,2106 @@
+{
+  "slug": "nano-banana-2-1",
+  "synced_at": "2026-12-08T14:35:20.007Z",
+  "sources": [
+    {
+      "key": "x-direct",
+      "type": "x",
+      "url": "https://x.com",
+      "tool": "sandbase_twitter_web_tweet_detail",
+      "license": "Original creators retain rights; no blanket reuse license."
+    }
+  ],
+  "categories": {
+    "other": 34,
+    "portrait": 23
+  },
+  "items": [
+    {
+      "id": "2107218168674672705-body-prompt",
+      "title": "Nano Banana 2.1 work by @doe_naps",
+      "title_zh": "@doe_naps 的 Nano Banana 2.1 作品",
+      "category": "other",
+      "prompt": "",
+      "images": [
+        "/lab/media/prompts/blobs/1d216ed489f9629559553ddbcb58ffaca21216bc606c3e4dc2fb3e770aedf2df.jpg",
+        "/lab/media/prompts/blobs/9cd6e5b52c668f6d86503a30f06e5f1ddcb5e339d74e4711fa8f8569ec3b7974.jpg"
+      ],
+      "author": "doe_naps",
+      "source_url": "https://x.com/doe_naps/status/2107218168674672705",
+      "via": "x-direct",
+      "has_slots": false,
+      "prompt_unavailable": true,
+      "provenance": {
+        "type": "x",
+        "post_id": "2107218168674672705",
+        "published_at": "Mon Oct 05 21:15:36 +0000 2026",
+        "prompt_source": "none",
+        "model_claim": "Nano Banana 2.1 is out, so I ran the same prompt on 2.1 and Nano Banana Pro.",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "none-single-v3",
+        "source_text_sha256": "d65f344d64e3a929997a3e0d7b7582380cec32ccf1f58f9c123e32cc1780816f",
+        "run_id": "38a4b365-357f-4885-9728-b61d3b98615a",
+        "raw_sha256": "a05e01d95dc833a989d16b5a7123491056b68bf613a1a1d92192234ca0fdb5ec",
+        "result_media_ids": [
+          "2107218144754536448",
+          "2107218155995328512"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed: the author showed a Nano Banana 2.1 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.",
+          "zh-CN": "自动收录：作者展示了 Nano Banana 2.1 的结果但未公开提示词。模型归属依据作者声明；SandBase 尚未复跑此示例。 作者未公开提示词，仅作为作品示例展示。"
+        }
+      }
+    },
+    {
+      "id": "2107244287469772800-body-prompt",
+      "title": "Nano Banana 2.1 work by @doe_naps",
+      "title_zh": "@doe_naps 的 Nano Banana 2.1 作品",
+      "category": "other",
+      "prompt": "",
+      "images": [
+        "/lab/media/prompts/blobs/1d216ed489f9629559553ddbcb58ffaca21216bc606c3e4dc2fb3e770aedf2df.jpg",
+        "/lab/media/prompts/blobs/45d9e1fe8e9d26952683053163d3fdc0e5a15f990652d7fe4e123b5ceb3d2e15.jpg"
+      ],
+      "author": "doe_naps",
+      "source_url": "https://x.com/doe_naps/status/2107244287469772800",
+      "via": "x-direct",
+      "has_slots": false,
+      "prompt_unavailable": true,
+      "provenance": {
+        "type": "x",
+        "post_id": "2107244287469772800",
+        "published_at": "Mon Oct 05 22:59:23 +0000 2026",
+        "prompt_source": "none",
+        "model_claim": "Same prompt on Nano Banana 2.1 and GPT Image 2.5",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "none-single-v3",
+        "source_text_sha256": "9ac8f9948c30ea8bb150284ecd765cf45f23b4fb488b8655d4b83454381c2af4",
+        "run_id": "7c93e9b5-8dab-430f-871d-b87433a77c65",
+        "raw_sha256": "d14e27910d016048ab7cc220a21213d30fd16e31b2d59aef19201c9920c1b816",
+        "result_media_ids": [
+          "2107244218406277120",
+          "2107244261871849472"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed: the author showed a Nano Banana 2.1 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.",
+          "zh-CN": "自动收录：作者展示了 Nano Banana 2.1 的结果但未公开提示词。模型归属依据作者声明；SandBase 尚未复跑此示例。 作者未公开提示词，仅作为作品示例展示。"
+        }
+      }
+    },
+    {
+      "id": "2107507607183478923-body-prompt",
+      "title": "Image prompt by @nicekate8888",
+      "title_zh": "@nicekate8888 分享的图片提示词",
+      "category": "other",
+      "prompt": "Nano Banana 2.1 已推出，请搜索信息，并生成适合小红书的海报，3:4",
+      "images": [
+        "/lab/media/prompts/blobs/f171b279b75779e2e8c558d648d049145fc5744f460e9a5b2bb684ab49c8b66a.jpg"
+      ],
+      "author": "nicekate8888",
+      "source_url": "https://x.com/nicekate8888/status/2107507607183478923",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2107507607183478923",
+        "published_at": "Tue Oct 06 16:25:43 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "Nano Banana 2.1 居然是基于 Gemini 3.6 Flash，智力上有所欠缺，下图，思考程度 high",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "3069af054cbb77d1431f98d7a8aab09914840c183981c8fe531b7752620953f9",
+        "run_id": "63220e84-7b89-4c7f-a0c1-51f71be8e918",
+        "raw_sha256": "6c4b42fb1210e82bd394cf9c5fecbeaec60f8af46fd9d601515a6990b5e8e6a3",
+        "result_media_ids": [
+          "2107507174419357696"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2107666921277870562-body-prompt",
+      "title": "Nano Banana 2.1 work by @28inkya",
+      "title_zh": "@28inkya 的 Nano Banana 2.1 作品",
+      "category": "other",
+      "prompt": "",
+      "images": [
+        "/lab/media/prompts/blobs/e3bea6d72a8fa709b02c5ae065b647772d1cecd2ce1943b76fd0c87b9e7134ea.jpg"
+      ],
+      "author": "28inkya",
+      "source_url": "https://x.com/28inkya/status/2107666921277870562",
+      "via": "x-direct",
+      "has_slots": false,
+      "prompt_unavailable": true,
+      "provenance": {
+        "type": "x",
+        "post_id": "2107666921277870562",
+        "published_at": "Wed Oct 07 02:58:47 +0000 2026",
+        "prompt_source": "none",
+        "model_claim": "新モデルのNano Banana 2.1がgoogle flowで使えるとの事で、前に作った漫画のプロンプトを試してみた。『日本語で』と指定しても3/4くらいの生成は英語だった。改めてChatGPT Images 2.5で一発生成してみたものも並べてみたけど、ちゃんと条件を揃えた比較になってるかは謎。 https://t.co/ZxJ1gGhvdn",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "none-single-v3",
+        "source_text_sha256": "58c1bbc24fb54d483868877dce346a3378b9ef4e5e15fbb49967b7201b552dc2",
+        "run_id": "dfc3abb4-b932-4b31-a60b-020297060827",
+        "raw_sha256": "2b3c4ec162f4d3571f61cd0249b162dff4d12ad796c01070db10b71206cf4c3a",
+        "result_media_ids": [
+          "2107666795935268864"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed: the author showed a Nano Banana 2.1 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.",
+          "zh-CN": "自动收录：作者展示了 Nano Banana 2.1 的结果但未公开提示词。模型归属依据作者声明；SandBase 尚未复跑此示例。 作者未公开提示词，仅作为作品示例展示。"
+        }
+      }
+    },
+    {
+      "id": "2107678239158309266-body-prompt",
+      "title": "Nano Banana 2.1 work by @wshuyi",
+      "title_zh": "@wshuyi 的 Nano Banana 2.1 作品",
+      "category": "other",
+      "prompt": "",
+      "images": [
+        "/lab/media/prompts/blobs/5f9850a09193a3023fd8bd3a81dedc86c19af91a164ed0daab9e30571d01856b.jpg",
+        "/lab/media/prompts/blobs/e52d56ff49b5e5917cc1a94f56d7436b9a19da40f04a2dc19bff4e1ce4826d32.jpg",
+        "/lab/media/prompts/blobs/cd892885f917e0f6b70c59194671f5cbb0e8be81525833bd44d814452812df64.jpg"
+      ],
+      "author": "wshuyi",
+      "source_url": "https://x.com/wshuyi/status/2107678239158309266",
+      "via": "x-direct",
+      "has_slots": false,
+      "prompt_unavailable": true,
+      "provenance": {
+        "type": "x",
+        "post_id": "2107678239158309266",
+        "published_at": "Wed Oct 07 03:43:45 +0000 2026",
+        "prompt_source": "none",
+        "model_claim": "早上试了 Nano Banana 2.1，选的提示词为「王羲之正在写他的传世名作」。你觉得画得如何？😜 https://t.co/mAiHIh2a6t",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "none-single-v3",
+        "source_text_sha256": "1be0e9b896538b897440c198150b36e38df9625e97fbfe7265f2f868e1d8bd0d",
+        "run_id": "1a0d9f1f-b054-4328-b70b-11bf148972d0",
+        "raw_sha256": "1421f78b5750afb11de3f331d1be2d705db0149097a62ab961c72c275d729672",
+        "result_media_ids": [
+          "2107678212180631552",
+          "2107678212176465920",
+          "2107678212180553728"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed: the author showed a Nano Banana 2.1 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.",
+          "zh-CN": "自动收录：作者展示了 Nano Banana 2.1 的结果但未公开提示词。模型归属依据作者声明；SandBase 尚未复跑此示例。 作者未公开提示词，仅作为作品示例展示。"
+        }
+      }
+    },
+    {
+      "id": "2107691827323392159-body-prompt",
+      "title": "Image prompt by @rovvmut_",
+      "title_zh": "@rovvmut_ 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "A hyper-realistic, 8K resolution cinematic close-up portrait of the person in the uploaded image. The image features dramatic chiaroscuro lighting, heavily illuminating the left side of his face while casting deep, moody shadows on the right against a solid black background. He has an intense, direct gaze, dark brown eyes with square catchlights, and textured, wet-styled hair. He is wearing a plain black t-shirt. Render with 35mm film grain and a shallow depth of field, prioritizing extreme character consistency and highly detailed skin texture, including visible pores.",
+      "images": [
+        "/lab/media/prompts/blobs/6ee379097026e7544df18fa3e7bf7c6fcf27c0cbd6e2d8a678fa8b6fd5af92e9.jpg"
+      ],
+      "author": "rovvmut_",
+      "source_url": "https://x.com/rovvmut_/status/2107691827323392159",
+      "via": "x-direct",
+      "has_slots": false,
+      "needs_input": true,
+      "provenance": {
+        "type": "x",
+        "post_id": "2107691827323392159",
+        "published_at": "Wed Oct 07 04:37:45 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "My first test with Nano Banana 2.1",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "1ffc11a189d76a34e94497d6e714e88dff4434f564bd09b01b83e7731bf6c592",
+        "run_id": "e51be4c6-7aaa-40d3-9628-7546292c619e",
+        "raw_sha256": "2105b3b28846014d528f3612f38bd2712152f7e5159a28bf264b7b0e53ce890a",
+        "result_media_ids": [
+          "2107691815222841344"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example. The prompt needs an uploaded reference image that the author did not include here.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。 提示词需上传参考图，原帖未附带该图。"
+        }
+      }
+    },
+    {
+      "id": "2107842447577321841-body-prompt",
+      "title": "Image prompt by @Aki_LIG",
+      "title_zh": "@Aki_LIG 分享的图片提示词",
+      "category": "other",
+      "prompt": "An exquisite original hand-embroidered textile artwork photographed in rich macro detail: a tiny night train travels through snowy mountains beneath a sky of metallic-thread stars on deep indigo cloth. Satin stitches, raised wool snow, fine gold running stitches for windows, subtle silk-thread aurora; the landscape tells a quiet imaginative story. Warm directional craft-studio light reveals every fiber, sophisticated composition, no words or logos.",
+      "images": [
+        "/lab/media/prompts/blobs/ce88c0baf3ffe02bc0caec02deb80b61bee2014cb9da19618831ff3dd460115a.jpg"
+      ],
+      "author": "Aki_LIG",
+      "source_url": "https://x.com/Aki_LIG/status/2107842447577321841",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2107842447577321841",
+        "published_at": "Wed Oct 07 14:36:15 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "Nano Banana 2.1",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "ca6325a82ba11e8632237d7fb2eb31188ab4c787011d70e9bfd23948dc8043da",
+        "run_id": "9b7f136b-4237-4849-9683-03eff4a13228",
+        "raw_sha256": "f0e575cf97e7a703631c2c594f9f78f23a86242bd69eb7db9e73d43800bead98",
+        "result_media_ids": [
+          "2107842347270885376"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2107850789750521904-body-prompt",
+      "title": "Image prompt by @misakin883",
+      "title_zh": "@misakin883 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "横3:2のカフェイベント広告を1枚制作してください。実写の集合写真と日本語の注文一覧を組み合わせた、精密で自然な広告デザイン。\n\n【全体の構成】\n画面上部15％を見出しに使う。\n残り85％は、左側75％をカフェの集合写真、右側25％を注文一覧に使う。\n背景は生成り、文字は濃い茶色。写真と文字を明確に区切り、文字の読みやすさを確保する。\n上部には次の2行を表示する。\n大きな明朝体：「秋のスコーン試食会」\n小さなゴシック体：「MISAKI CAFE」\n【写真の舞台と構図】\n木製の長いカウンターがある明るいカフェ。\nカウンターの後ろに、成人の日本人6人が横一列に立っている。全員の頭頂から腰までが入り、顔と両手と持ち物を確認できる正面構図。\n6人の身長、年齢、顔立ちは自然に異なる。人物同士の間に適度な隙間を取り、持ち物が隣の人と重ならないようにする。\n写真に登場する人物は、この6人だけ。\n【6人の並び順】\n以下の「左」「右」は、すべて完成画像を見る人から見た方向を指す。\n画面左から右へ、次の順に正確に並べる。\n\n1人目：\n短い黒髪の30代男性。白いシャツと緑色のエプロン。\n右手でステンレスのティーポットを持ち、カウンター上の透明なガラスカップに紅茶を注いでいる。\nカップは3個が横一列。中央のカップだけに紅茶が入り、左右の2個は空。\nポットの注ぎ口から中央のカップへ、紅茶が1本の連続した流れで注がれている。\n2人目：\n黒髪のボブ、丸い眼鏡をかけた20代女性。黄色いニット。\n青い陶器のマグカップ1個を両手で持っている。\n3人目：\n黒い短髪の40代男性。紺色のシャツ。\n赤い表紙の本1冊を開き、両手で持っている。開いた本のページと赤い表紙が見える。\n\n4人目：\n茶色の髪をまとめた20代女性。白いブラウスと赤茶色のエプロン。\n左手で透明なガラスボウルを持ち、右手の金属製の泡立て器で、中の白いクリームを混ぜている。\nボウルを通してクリームと泡立て器が見える。\n5人目：\n白髪のショートヘアの60代女性。紫色のカーディガン。\n両手で小さな籐のかごを持っている。かごの中には黄色いレモンが正確に2個あり、両方を確認できる。\n6人目：\n白髪で口ひげのある60代男性。ベージュのカーディガン。\n左手の手のひらに赤いりんご1個を載せ、右手は自然にカウンターに置いている。\n【カウンター上のスコーン】\nカウンターの手前に、皿を3枚、横一列に置く。\n3枚の皿は人物の持ち物と重ならず、皿の中身をすべて確認できる。\n画面左：\n青い皿。プレーンスコーンを正確に2個。\n\n画面中央：\n白い皿。チョコスコーンを正確に3個。\n画面右：\n赤茶色の皿。紅茶スコーンを正確に4個。\nスコーンは合計9個。\nそれぞれの皿の中では、スコーンを積み重ねず、1個ずつ隙間を空けて並べる。\nプレーンは黄金色、チョコは濃い茶色、紅茶は薄い茶色で細かな茶葉が見える。\n\n【右側の注文一覧】\n見出しは「本日の注文」。\nその下に、商品名・個数・金額を3列で揃えた表を配置する。\n文字と数字は、以下を正確に表示する。\n「商品名　個数　金額」\n「プレーン　2個　640円」\n「チョコ　3個　1,080円」\n「紅茶　4個　1,520円」\n表の下には区切り線を入れ、次の2行を大きめに表示する。\n「合計 9個」\n「合計金額 3,240円」\n最下部には次の1行を表示する。\n「開催時間 10:00〜18:00」\n\n文字は読みやすい日本語のゴシック体。\n商品名は左揃え、個数と金額は右揃え。指定した文字だけを表示する。\n【光と質感】\n左側から柔らかい自然光が差し込む。\n6人の顔、両手、持ち物、9個のスコーンにピントが合っている。背景だけをわずかにぼかす。\n肌の細かな質感、ニットの編み目、シャツの織り目、籐の編み目、金属の反射、ガラスの透明感、陶器の光沢、スコーンの生地の層を描き分ける。\n手は自然な人体構造とし、指が持ち物に接する位置を正確に描写する。\n広告としてまとまりのある美しい仕上がりにしながら、人数・並び順・衣服の色・持ち物・食品の個数・注文一覧の対応をすべて満たす。",
+      "images": [
+        "/lab/media/prompts/blobs/ccc862012f22b53aba9aaa17998840a2687917362916fe9704b1e2e429f17161.jpg",
+        "/lab/media/prompts/blobs/5acfd20d56df77dcc406d98177aca909044d8d5469c03458f9f2dde88b9bbfbe.jpg",
+        "/lab/media/prompts/blobs/833a80fbcca90ce05ac3539e771f7d337704c3d0e5ffa9c3fd6b96d94a0fad20.jpg",
+        "/lab/media/prompts/blobs/6e75344525c0d920c5a8c2fcb2d539f5e248f20184ee3a255d5190b48328f238.jpg"
+      ],
+      "author": "misakin883",
+      "source_url": "https://x.com/misakin883/status/2107850789750521904",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2107850789750521904",
+        "published_at": "Wed Oct 07 15:09:24 +0000 2026",
+        "prompt_source": "self-thread",
+        "model_claim": "・Nano Banana 2.1",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "self-thread-single-v3",
+        "source_text_sha256": "88eeb376615d5aeb7ad8d37d060f7d34294d382e9467d73ce1b3cda418da5fd1",
+        "run_id": "65739c52-0ce8-4bbe-b019-099e99767e20",
+        "raw_sha256": "51cde918c2bfc2f32c80f4722ca3d6bea4df88c83841c2e166099951d8f9f128",
+        "result_media_ids": [
+          "2107844926545539073",
+          "2107844951824646145",
+          "2107844965581946880",
+          "2107845003800399872"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed: the author shared the prompt in a follow-up tweet of the same thread. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "自动收录：作者在同一串推文的下一条中分享了提示词。模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2108777847800426542-body-prompt",
+      "title": "Image prompt by @Emmma___0",
+      "title_zh": "@Emmma___0 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "Transform the uploaded image into a modern studio portrait. Preserve the subject’s identity and features. Show half the face on the left; stack [NAME] vertically on the right, with each letter filled by matching details from the hidden half. Seamless alignment, [BACKGROUND] backdrop, [LIGHTING], modern typography.",
+      "images": [
+        "/lab/media/prompts/blobs/e5b9a3592ed391745ca8a899129f78eac2ec5d62ddb3258a2ff8a1d80882e391.jpg",
+        "/lab/media/prompts/blobs/a95c01c3fc8d54fa66550b80333e1083dec4910c5489f0b5428102a581666ec4.jpg"
+      ],
+      "author": "Emmma___0",
+      "source_url": "https://x.com/Emmma___0/status/2108777847800426542",
+      "via": "x-direct",
+      "has_slots": false,
+      "needs_input": true,
+      "provenance": {
+        "type": "x",
+        "post_id": "2108777847800426542",
+        "published_at": "Sat Oct 10 04:33:12 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "Made with Nano Banana 2.1",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "e84a9122acd588cfaae348460a8f8158ad9c6c9d8e5f5f42375b497f25bda966",
+        "run_id": "513569cb-abeb-426c-b37d-2f2d88cc0c61",
+        "raw_sha256": "d16dddb1b646925851735c05b6c319d94464af4fff97ac6aa3a60fcdbc659e51",
+        "result_media_ids": [
+          "2108777800329310208",
+          "2108777812610191360"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example. The prompt needs an uploaded reference image that the author did not include here.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。 提示词需上传参考图，原帖未附带该图。"
+        }
+      }
+    },
+    {
+      "id": "2109247804707348591-body-prompt",
+      "title": "Image prompt by @harboriis",
+      "title_zh": "@harboriis 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "Use the uploaded image as the primary reference. Recreate the same person, face, and exact composition, keeping the same face impression, hairstyle, sunglasses, and outfit. A cinematic close-up portrait of a person wearing black rectangular sunglasses, a plain light-colored (white) crew-neck T-shirt, and small ear stud. Their head is slightly tilted, with calm, confident, and cool expression. Use dramatic dual-tone lighting: cool blue light from the front/left side and warm orange rim light from the right side, creating strong cinematic contrast. Keep the background heavily blurred with bokeh, no distractions. Maintain realistic skin texture, sharp facial details, shadows, DSLR quality, 85mm lens, HDR, premium cinematic color grading, ultra-realistic, highly detailed, crisp focus, photorealistic. Vertical 3:4 composition.",
+      "images": [
+        "/lab/media/prompts/blobs/34834de6479d23b06199821d8343073c2cca20c9b7d2fc928ef0bf4f105cfb9d.jpg",
+        "/lab/media/prompts/blobs/2270c00d5e5d862a174ea8425ce1447059071d9794832e4741630f1884cd1199.jpg"
+      ],
+      "author": "harboriis",
+      "source_url": "https://x.com/harboriis/status/2109247804707348591",
+      "via": "x-direct",
+      "has_slots": false,
+      "needs_input": true,
+      "provenance": {
+        "type": "x",
+        "post_id": "2109247804707348591",
+        "published_at": "Sun Oct 11 11:40:39 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "Made with Nano Banana 2.1",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "51d58d4642d6ef14d8d737a3d2270c20f41cf4630ba235dd9ffcc46e92153bd0",
+        "run_id": "d55697b1-bc99-4c7a-8482-4371a58c999a",
+        "raw_sha256": "a9172dd82159dcb2cde162dbd147423419618dcb14e39ad126577ab96f905a74",
+        "result_media_ids": [
+          "2109247788353765376",
+          "2109247796490776576"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example. The prompt needs an uploaded reference image that the author did not include here.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。 提示词需上传参考图，原帖未附带该图。"
+        }
+      }
+    },
+    {
+      "id": "2109612294590333282-body-prompt",
+      "title": "Image prompt by @Gdgtify",
+      "title_zh": "@Gdgtify 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "2x2 grid, 16:9, do this for 4 clever cooking scenes: INPUT ::= PERSONA_SEED + CUISINE_LANE + FRAME_TYPE    TASTE_1 :: read the cuisine  - what the cooking does to the room: wok steam, flour dust, smoke curl, citrus mist  - the hero texture of this lane: pull, crackle, drip, char, lamination  - honest kitchen evidence: sauce-splashed stove, stained apron, knife mid-board  - hands tell the résumé: small burn scars, practiced grip, flour in the nail beds    TASTE_2 :: read the frame type  - POV hands = 35mm overhead-diagonal, persona's hands + forearms only, dish 60% of frame  - portrait-with-dish = 50mm, persona mid-laugh or mid-taste, dish lifted into shared focus  - tablescape = 24mm slightly high, persona reaching in from the edge, abundance sprawl    APPETITE :: physics of delicious  - steam needs backlight to exist — place the window or lamp behind the food  - glisten on fats, matte on breads, condensation on cold glass  - controlled mess: a torn edge, a drip caught mid-run; sterile plates kill hunger  - persona's reaction is the seasoning: eyes on the food, never on the camera    STAGE :: warm frame  - 4:5, shallow depth (f/2.2), warm-neutral grade, no orange oversaturation  - kitchen or table is mid-use, not styled dead  - the unforgettable feature survives the crop even in the POV hands variant    BAR :: the viewer's mouth reacts before their brain does, and the hands could plausibly have cooked this for ten years",
+      "images": [
+        "/lab/media/prompts/blobs/eaa02cf6b85c7befd7520733d08327c442ceeb9f02c37e90b20c0bc965471f3a.jpg"
+      ],
+      "author": "Gdgtify",
+      "source_url": "https://x.com/Gdgtify/status/2109612294590333282",
+      "via": "x-direct",
+      "has_slots": false,
+      "needs_input": true,
+      "provenance": {
+        "type": "x",
+        "post_id": "2109612294590333282",
+        "published_at": "Mon Oct 12 11:49:00 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "I aske Nano Banana 2.1 to give me 4 cooking scenes. I like the output better than GPT 2.5",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "fdd03747b24cc1a65327fc14c97eec31bbd339ef0491dafcf34f34b941ae9956",
+        "run_id": "8cb3ec36-b53f-4a7e-954e-e7d19a2aef53",
+        "raw_sha256": "3ce20078fd71c075987e5f10a413df38427e20a3a483d9857ea0216e19094d53",
+        "result_media_ids": [
+          "2108547577788366848"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example. The prompt needs an uploaded reference image that the author did not include here.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。 提示词需上传参考图，原帖未附带该图。"
+        }
+      }
+    },
+    {
+      "id": "2111332272670417236-body-prompt",
+      "title": "Image prompt by @ChillaiKalan__",
+      "title_zh": "@ChillaiKalan__ 分享的图片提示词",
+      "category": "other",
+      "prompt": "Create a premium editorial poster featuring a two-part visual composition. The upper half shows a photorealistic photograph of [SUBJECT] in [SETTING], captured in warm natural sunlight with realistic skin texture, authentic expressions, soft highlights, and cinematic depth of field. The lower half transforms the exact same scene into a beautiful hand-painted digital illustration, preserving the subject’s pose, hairstyle, clothing, colors, and key visual details.\n\nPlace the illustrated scene inside a clean rectangular frame on a warm ivory, subtly textured paper background. Use a charming contemporary illustration style with delicate brush textures, simplified organic shapes, pastel colors, soft outlines, and a nostalgic summer-magazine aesthetic. Add tasteful decorative elements that complement the scene.\n\nBelow the illustration, include a centered minimalist editorial title reading “[MAIN TITLE]” in thin, widely spaced uppercase typography, followed by a smaller subtitle reading “[TAGLINE]” in elegant letter-spaced text. Add a short, thin pastel-colored line underneath.\n\nMaintain balanced spacing, refined art direction, a cohesive color palette, and a sophisticated print-design finish. Vertical 3:4 composition, high resolution, natural lighting, polished editorial layout, aesthetically pleasing, realistic-to-illustration transformation.\n\nAvoid clutter, excessive text, distorted anatomy, inconsistent facial features, harsh colors, heavy borders, and unnecessary graphic elements.",
+      "images": [
+        "/lab/media/prompts/blobs/3eaa7367596a1dc99956facf55f36ec20950f652b1d12a2c1aefd14ede52e0a5.jpg",
+        "/lab/media/prompts/blobs/b8fecc7d20309bb2ed41f8caf0d62c7130cff7035b616d1a2f09a19720305bad.jpg",
+        "/lab/media/prompts/blobs/3bf0cd28032708cc362f88d952a2557640310d37e76248469af8076af994e625.jpg"
+      ],
+      "author": "ChillaiKalan__",
+      "source_url": "https://x.com/ChillaiKalan__/status/2111332272670417236",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2111332272670417236",
+        "published_at": "Sat Oct 17 05:43:35 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "Made with Nano Banana 2.1",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "de416a0f468d12359526d4c30918e10f875b8e51fae624831bb93b8d87ee2284",
+        "run_id": "6b66d9e9-b0ea-4b47-92ad-1dd4d97a5aa5",
+        "raw_sha256": "ea9e287325962bc296133dfd988b5519b68df08c1f5790cdb87133224282a239",
+        "result_media_ids": [
+          "2111332186293182464",
+          "2111332186163183616",
+          "2111332186188365824"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2112461761266032799-body-prompt",
+      "title": "Image prompt by @MissDelulu9",
+      "title_zh": "@MissDelulu9 分享的图片提示词",
+      "category": "other",
+      "prompt": "Extreme close-up mixed-media storybook illustration of [HUMAN] with [ANIMAL] beside them in [SETTING]. Oversized tilted head, gigantic uneven blue-green eyes, thick eyebrows, tiny nose, coral-pink freckled cheeks, thin neck, and miniature hands. Irregular color planes, translucent watercolor, cut-paper layers, ink washes, chalk-pastel grain, and delicate pencil outlines. Sweeping graphic hair with white scribbles. Wearing [CLOTHING], in [COLORS]. Abstract organic background, smaller wide-eyed matching animal, playful asymmetry, intimate composition, and tactile painterly texture.",
+      "images": [
+        "/lab/media/prompts/blobs/9f08588b7064fa6a28bebb2cd7a6acc25cfb87fb9acc618a25cbe225b07bfba5.jpg",
+        "/lab/media/prompts/blobs/b6ba8998e9693710b0c0c1506dbe66fe18e88df4b44b650219d2ae5d098900c4.jpg"
+      ],
+      "author": "MissDelulu9",
+      "source_url": "https://x.com/MissDelulu9/status/2112461761266032799",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2112461761266032799",
+        "published_at": "Tue Oct 20 08:31:46 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "Made with Nano Banana 2.1 on @atlas_cloud_ai",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "1b3a6155fc6d3bfd68cdeb1e7a620edc2fc7283fea229bddda8f35d2deea7138",
+        "run_id": "796a69ca-6daf-4b04-bade-e1bcee998a26",
+        "raw_sha256": "f08ac00c7e9b34e845d52b17cb57b4415987f2c23979766eada27bec53b91cc1",
+        "result_media_ids": [
+          "2112461736330907648",
+          "2112461749337354240"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2112848463205699605-body-prompt",
+      "title": "Nano Banana 2.1 work by @tacu_ai",
+      "title_zh": "@tacu_ai 的 Nano Banana 2.1 作品",
+      "category": "other",
+      "prompt": "",
+      "images": [
+        "/lab/media/prompts/blobs/98a6a2426bdc1c6c1f04a251b8bf3cf7d25349f4004991ca9fb125ed41f16beb.jpg"
+      ],
+      "author": "tacu_ai",
+      "source_url": "https://x.com/tacu_ai/status/2112848463205699605",
+      "via": "x-direct",
+      "has_slots": false,
+      "prompt_unavailable": true,
+      "provenance": {
+        "type": "x",
+        "post_id": "2112848463205699605",
+        "published_at": "Wed Oct 21 10:08:23 +0000 2026",
+        "prompt_source": "none",
+        "model_claim": "Nano Banana 2.1、Tacuでも無料で使えるようになりました🍌",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "none-single-v3",
+        "source_text_sha256": "69b59961896bd6c51fc9be111acc3e6ad2e83b7f9fe4a0fb616e20aa124432fc",
+        "run_id": "6cff4150-e3a1-48c2-804b-04264c867925",
+        "raw_sha256": "8012e33122155793cb5fae505badf975ba875683b64c45f38c4a46d5eb35b315",
+        "result_media_ids": [
+          "2112848123836198912"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed: the author showed a Nano Banana 2.1 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.",
+          "zh-CN": "自动收录：作者展示了 Nano Banana 2.1 的结果但未公开提示词。模型归属依据作者声明；SandBase 尚未复跑此示例。 作者未公开提示词，仅作为作品示例展示。"
+        }
+      }
+    },
+    {
+      "id": "2113435240056185335-body-prompt",
+      "title": "Image prompt by @heathergreen",
+      "title_zh": "@heathergreen 分享的图片提示词",
+      "category": "other",
+      "prompt": "A retro-inspired illustration in a palette of pink, purple, yellow, orange, and warm off-white, featuring a whimsical skull with flowers blooming from its eye sockets, mushrooms sprouting from the top of its head, and tiny furry creatures climbing over it. Centered, balanced composition with bold hand-drawn outlines, playful vintage poster styling, subtle print texture and gentle grain, rich decorative details, and a warm, nostalgic mood.",
+      "images": [
+        "/lab/media/prompts/blobs/c2969e4ead628afbad991183ab6388cb4638ba7bcefdb621c62cedd149508ca0.jpg"
+      ],
+      "author": "heathergreen",
+      "source_url": "https://x.com/heathergreen/status/2113435240056185335",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2113435240056185335",
+        "published_at": "Fri Oct 23 01:00:01 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "#promptshare with Nano Banana 2.1 and generated with @magnific",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "5ef1c94237bf4f74b38cd0b2785818dd0db7f57841dac52e2f458844a878ab5c",
+        "run_id": "252b12d8-a6af-4c6b-97bb-9b483cf13263",
+        "raw_sha256": "2b8ca514d13a887e32bfd946593f681ecfcda3ee11760cbe5de52f01b0e54891",
+        "result_media_ids": [
+          "2112140925736476672"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2114038400735191523-body-prompt",
+      "title": "Image prompt by @ou_zhen599",
+      "title_zh": "@ou_zhen599 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "A full-bleed vertical athleisure fashion poster for the original overseas brand \"KUMORA ACTIVE\", designed as a premium 2x2 studio contact-sheet for the hero product \"STUDIO MOTION SET\". Show the same adult female model, clearly over 20, in all four panels against a pure white seamless studio background with narrow white spacing between panels.\n\nPanel layout: upper-left chest-up portrait; upper-right full-body motion pose; lower-left crouched floor pose; lower-right dynamic cropped jacket-lift pose. The four frames must feel like one continuous studio session. The model wears the same cohesive black-and-white set in every panel: black halter sport bra with white elastic band reading \"KUMORA ACTIVE\", wide black track pants with twin white side stripes, oversized cropped black shell jacket with subtle mesh panels and small white label, black curved-brim cap with tiny white K mark, and silver on-ear sport headset with circular earcups. Outfit, cap, headset, and identity stay fully consistent; only pose and jacket position change.\n\nExpressions are calm, focused, and editorial: side glance in portrait, active standing pose, quiet direct crouch, wind-swept profile in the jacket-lift crop. Keep the headset visible in every frame. Use soft high-key studio lighting from the front upper left with gentle fill and subtle contact shadows only where needed. White background is the dominant field; black garments form the graphic structure; white trims and stripes create rhythm; the silver headset is the product highlight. Preserve detail in black fabrics: matte stretch bra, ribbed elastic band, white piping, nylon jacket sheen, mesh texture, cap stitching, woven label, and clean metal earcups.\n\nExact visible text only: small \"KUMORA ACTIVE\" near the top of each panel, and bold bottom-center title \"STUDIO MOTION SET\" in black uppercase sans serif. No extra copy.\n\nNegative constraints: no extra models, no identity drift, no mismatched outfit pieces, no missing headset, no broken hands or limbs, no chaotic panel geometry, no crushed black fabric, no plastic skin, no dirty floor, no harsh shadows, no real logos, no misspelled text, no typography over face or headset, no gym or street background, no props, no collage artifacts, no painterly drift.",
+      "images": [
+        "/lab/media/prompts/blobs/4fbea413bb87ccadac8d381505d3d64daeab2a87f4dd35d93e868294244d40ac.jpg",
+        "/lab/media/prompts/blobs/56d01a077fd3b84bdf45e19e11e9455d4e331c23771b48aa77df046d1f9f051a.jpg"
+      ],
+      "author": "ou_zhen599",
+      "source_url": "https://x.com/ou_zhen599/status/2114038400735191523",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2114038400735191523",
+        "published_at": "Sat Oct 24 16:56:46 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "👉Left: GPT image 2.5 | Right: Nano Banana 2.1",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "d4724c8ccd1754c93623f44974d9519ffb90e150d89ecc4e0ef6d1240925496f",
+        "run_id": "9b318dc9-cc2e-4949-b157-d0bcd53763a9",
+        "raw_sha256": "bbdf4fa5ca839223f48c89cfb01c27405891aca3edaaa8dec59f8537eb675d28",
+        "result_media_ids": [
+          "2114038348360859649",
+          "2114038348386095104"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2114043771960852718-body-prompt",
+      "title": "Image prompt by @ou_zhen599",
+      "title_zh": "@ou_zhen599 分享的图片提示词",
+      "category": "other",
+      "prompt": "A full-bleed vertical luxury eyewear poster for the original overseas brand \"AEROVIA\", combining wind-driven profile tension, precise eyewear-and-hair detail, and a reduced curatorial layout. The hero product is the \"WINDLINE SHADES\": oversized translucent amber sunglasses shown in high-fashion studio photography from an extreme high overhead three-quarter angle.\n\nShow an adult female model, clearly over 20, in a left-facing profile with head slightly lowered, cropped from head and flying hair to upper torso. The face, sunglasses, and hand form a compact diagonal from upper left to lower center. One hand rests under the chin with elongated fingers and deep burgundy nails, staying below the jawline and away from the lenses. The sunglasses must be the sharpest element: oversized square frames with warm translucent amber acetate rims, thick sculpted temples, dark smoke lenses, black hinge details, and a tiny original silver \"A\" mark on the side arm. Keep rim thickness, bridge form, hinge pins, temple connection, lens reflections, and face contact structurally believable.\n\nHair is platinum blonde in tight dark-and-blonde braids wrapping the scalp, with loose wind-blown strands sweeping toward the upper right as the main motion cue. A sleeveless dark plum technical top remains secondary and acts only as a grounding mass. Use a minimal cool blue-gray gradient studio background with no props or scenery. Depth comes from the overhead angle, floating hair strands, hand-to-face overlap, the sunglass silhouette, and soft falloff under the shoulders.\n\nLighting is hard-soft studio light from the upper left, creating highlights on the amber acetate, cheekbone, platinum strands, burgundy nails, and shoulder, with cool fill preserving shadow detail. Color hierarchy: blue-gray background as the dominant field, amber sunglasses as the hero accent, platinum hair as motion highlight, dark plum top as the grounding tone, burgundy nails as a small secondary accent.\n\nKeep highest detail on the eyewear and hair: glossy amber acetate, smoke lens reflections, hinge pins, temple edges, bridge geometry, braided texture, loose strands, and clean hand contact near the jaw. Skin stays realistic with natural editorial texture. Hair edges remain fine and separated.\n\nExact visible text only:\nTop-left: \"AEROVIA\"\nTop-right: \"WINDLINE SHADES\"\nTypography: small white uppercase sans serif with wide spacing, placed in the upper corners away from the face, hair, hand, and sunglasses.\n\nNegative constraints: no distorted profile, broken sunglass geometry, missing temples, extra hands, distorted fingers, impossible neck angle, or hair covering the eyewear; no plastic skin, muddy amber acetate, dead black lenses, smeared hair, flat light, or dirty background; no copied real logos, misspelled \"AEROVIA\", extra text, gibberish marks, or typography over the face or sunglasses; no street background, excessive jewelry, sci-fi interface, painterly drift, collage artifacts, or low-quality eyewear edges.",
+      "images": [
+        "/lab/media/prompts/blobs/e844e16fad02cff5b4601ab70b007969c3b82dd3927350637bab98fb816555b7.jpg",
+        "/lab/media/prompts/blobs/71ce70221351713ed551573d703d7e18e3413c74045db01780e18655c843efa7.jpg"
+      ],
+      "author": "ou_zhen599",
+      "source_url": "https://x.com/ou_zhen599/status/2114043771960852718",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2114043771960852718",
+        "published_at": "Sat Oct 24 17:18:06 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "👉Left: GPT image 2.5 | Right: Nano Banana 2.1",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "9627f327d4f87248c280ad4ab10744d7906f6b0ccaadb0c85d06cb7b6cc828da",
+        "run_id": "23cd5ed0-73fe-4fe1-b603-9e77f4441280",
+        "raw_sha256": "deb087c477a629b81f8221b17bea1ce5cae90e264878deae69ab61659f96134e",
+        "result_media_ids": [
+          "2114043714129764352",
+          "2114043738649669632"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2114602074008965591-body-prompt",
+      "title": "Image prompt by @Emmma___0",
+      "title_zh": "@Emmma___0 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "A stunning hyper-realistic 3D anime woman with long, glossy jet-black hair, straight bangs, glowing crimson-red eyes, and an elegant, confident expression. She wears a fitted black sleeveless dress with intricate crisscross lace-up details along the waist, black fingerless gloves, and ornate gold headphones with delicate dangling accessories. Low-angle medium-full portrait, slightly tilted head, looking directly at the camera. Deep red smoky background with subtle glowing particles and large vertical gold Japanese calligraphy on the left side. Dramatic cinematic lighting, soft rim light outlining her hair and shoulders, realistic skin texture, detailed fabric, glossy hair strands, dark fantasy atmosphere, premium character poster, shallow depth of field, photorealistic 3D rendering, Unreal Engine 5 quality, intricate details, vertical 4:5 composition.",
+      "images": [
+        "/lab/media/prompts/blobs/4caa3bbc093279e4958952ad3b8e5fe6dc9dd0482f261d981f34a298b8e0981a.jpg",
+        "/lab/media/prompts/blobs/078ea005abc0feeae895fd2df80ee0da05fa3a2a9fe9ed6b9dc1b00127618f2d.jpg",
+        "/lab/media/prompts/blobs/af8b5f2ea3b0212383f75cd49344a31bbab5b5eb69d3398b59c55aa71072167f.jpg"
+      ],
+      "author": "Emmma___0",
+      "source_url": "https://x.com/Emmma___0/status/2114602074008965591",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2114602074008965591",
+        "published_at": "Mon Oct 26 06:16:36 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "Made with Nano Banana 2.1",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "42d6a80080946f89afcd92cfb3f07726fbf76159325c574ee6378d2f6361d273",
+        "run_id": "d0ac36bf-aed1-471b-bcde-0eb0361e0bea",
+        "raw_sha256": "6a16b291d87e0c352f26aef2e4c7c6c3266d00376839764923b11dfb0a9c303a",
+        "result_media_ids": [
+          "2114602050176892928",
+          "2114602058787807233",
+          "2114602066433990657"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2114910455420322161-body-prompt",
+      "title": "Image prompt by @Gdgtify",
+      "title_zh": "@Gdgtify 分享的图片提示词",
+      "category": "other",
+      "prompt": "2x2 grid, 16:9, do this for 4 eras that defined modern humanity: S₁ CHARACTER SILHOUETTE FILLED WITH SCENES (master) a central character silhouette whose interior is filled with\nscenes from the topic/era (city, sunset, objects, people); the silhouette IS the era. ¬S₁ = no silhouette / empty silhouette / scenes outside.\nS₂ ANTHROPOMORPHIZED OBJECTS WITH era's main emotion appropriate FACES surrounding the silhouette, 3–6 objects from the era with smiley faces\nand expressive eyes (cassette, phone, car, food, tool); each object is a character. ¬S₂ = no objects / no smiley faces / realistic objects / generic props.\nS₃ GIANT 3D TYPOGRAPHY + TAGLINES giant bold 3D title at the bottom naming the era/topic; taglines above the silhouette\nor panels; legible, retro style. ¬S₃ = small type / no 3D / no taglines / modern font.\nS SATURATED RETRO PALETTE saturated colors (neon pink, electric blue, sunset orange, lime green) on cream; retro\nposter feel; bold shapes. ¬S₄ = muted / grayscale / modern minimal / dark ground.\nS₅ MULTI‑PANEL OR COMPOSITIONAL DENSITY either a multi-panel layout (4 panels like Image 55) or a single dense\ncomposition with the silhouette + objects + title filling the frame; no empty space. ¬S₅ = sparse / single object / empty frame.\nη HONEST RETRO bold shapes, saturated fills, retro typography, poster texture.\nFORBIDDEN = no silhouette · empty silhouette · no smiley objects · small type · no 3D · muted palette · sparse · empty frame",
+      "images": [
+        "/lab/media/prompts/blobs/155ef5d16b34db268924a68bfbd180dfa47e6c74fcab53906861096e311d6341.jpg",
+        "/lab/media/prompts/blobs/ce94ca7ada85529badfed90e9d0dd64751f577b834029fc894703387441dd25a.jpg",
+        "/lab/media/prompts/blobs/c080fa23c82593009a3f0ffc9b8178a35dd5339ea42d5a4a81a0efd17eaeebf0.jpg",
+        "/lab/media/prompts/blobs/c31a3892cffbe40abd92839a28ceddb58c93f36feecf036f64b3e1bf5bf11ba4.jpg"
+      ],
+      "author": "Gdgtify",
+      "source_url": "https://x.com/Gdgtify/status/2114910455420322161",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2114910455420322161",
+        "published_at": "Tue Oct 27 02:42:00 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "The fun thing about prompts like this is they generate very different visuals, sometimes even with the same topic. The first 3 of GPT 2.5 and the last is Nano Banana 2.1 No competition.",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "9fc900a1aacd1e844976b7af39ff45d1831390d140d9d12206229c1ef49f4da1",
+        "run_id": "79ece145-f591-4b85-bf95-4098d6e8b5e8",
+        "raw_sha256": "f7d6b7d58506d74f1abf1b0f4d4e61c58cc702e82630d6c34e4109fb84a2b6c0",
+        "result_media_ids": [
+          "2113445290610966528",
+          "2113445290548105216",
+          "2113445310982705152",
+          "2113445837908914177"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2116021471957201018-body-prompt",
+      "title": "Image prompt by @Emmma___0",
+      "title_zh": "@Emmma___0 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "Create an aesthetic, close-up mirror selfie of a young woman. She has long, beautifully styled hair with voluminous waves. She is wearing patterned, lilac-colored under-eye patches, and her lips are coated in lip gloss. She is dressed in a white, form-fitting spaghetti-strap top. In one hand, she holds a glass of iced coffee, sipping through a straw, while her other hand holds a burgundy smartphone—visible in the mirror’s reflection.Her hands are adorned with gold bracelets and rings, complemented by a vibrant red manicure. The background is light and minimalist, illuminated by bright, natural light.",
+      "images": [
+        "/lab/media/prompts/blobs/1803bf28bd8c4ef13b373c2e68226388f797b5b4e1d24e833cabb110634de7ae.jpg"
+      ],
+      "author": "Emmma___0",
+      "source_url": "https://x.com/Emmma___0/status/2116021471957201018",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2116021471957201018",
+        "published_at": "Fri Oct 30 04:16:47 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "Made with Nano Banana 2.1",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "eb65327136f63054e25696ecdbb2e6e1e41c8887996c201f350ce7b99caed52c",
+        "run_id": "7c4e6580-cadc-4bd6-938b-8ca8a2b85002",
+        "raw_sha256": "0953c34ea0c3b514933e25e0b1ae9a2e21926587d7191a22698df1f7f930de2d",
+        "result_media_ids": [
+          "2116021318735020032"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2116533148255236104-body-prompt",
+      "title": "Image prompt by @Gdgtify",
+      "title_zh": "@Gdgtify 分享的图片提示词",
+      "category": "other",
+      "prompt": "2x2 grid, 16:9, do this for 4 questions that baffle humans: I₁  ELEGANT SINGLE‑FACE WORDMARK (master)   the phrase in ONE elegant/distinctive display face (condensed serif here),       set clean and dominant across one or two lines; the type IS the poster.   ¬I₁ = plain body face / multiple faces / small type / type sharing space with a separate illustration. I₂  NARRATIVE INSERTS IN LETTERFORMS   story icons integrated into the letters' anatomy — rocket through a counter, trail       as a connective swash, stars in counters, crescent as diacritic; the inserts read as part of the type composition,       not stickers.   ¬I₂ = icons beside/behind the type as separate art / floating stickers / inserts ignoring letter anatomy. I₃  STORY SEQUENCE LEGIBLE   the inserts imply the narrative sequence (launch → trail → destination moon/stars); the eye       follows the mission through the lockup.   ¬I₃ = random icons / no sequence / inserts that don't connect. I₄  TWO‑INK MINIMAL   one ink on a light ground (black on cream); no color, no extra imagery, generous negative space.       ¬I₄ = color / gradient / extra scenery / busy ground. I₅  LEGIBILITY PRESERVED   despite the inserts, every letter reads; no insert breaks a letter beyond recognition.       ¬I₅ = broken letters / illegible word / inserts overwhelming the type. η   HONEST TYPE   consistent letterform weight, clean insert linework, balanced counters. FORBIDDEN = plain wordmark · stickers beside type · inserts unrelated to story · color · extra imagery · illegible letters · inserts breaking letters · multiple faces",
+      "images": [
+        "/lab/media/prompts/blobs/1b3905bc73aa8ba8dda5bc3fd3ab921e85f14a3ac0c321312aab755cd6f5e362.jpg"
+      ],
+      "author": "Gdgtify",
+      "source_url": "https://x.com/Gdgtify/status/2116533148255236104",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2116533148255236104",
+        "published_at": "Sat Oct 31 14:10:00 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "I asked GPT and Nano Banana 2.1 to visualize 4 questions that baffle humans.",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "b213a1ad09a66b0a978a300e7b47f6b60f2d02dac8045a5aff3688cf06143cac",
+        "run_id": "31a1f054-82c0-4494-a616-ab690f98e7bd",
+        "raw_sha256": "611822865b00f3eb085a2132eea64776e3f392bdbd75c8a44cf31310ec0b169d",
+        "result_media_ids": [
+          "2115989635746701312"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2116766347409719643-body-prompt",
+      "title": "Image prompt by @oggii_0",
+      "title_zh": "@oggii_0 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "{\n\"format\": \"Portrait 3:4\",\n\"camera\": \"iPhone 17 Pro Max\",\n\"style\": \"Authentic smartphone photography, ultra-photorealistic, natural, not cinematic\",\n\"prompt\": \"Create an ultra-realistic photograph of a young beautiful Korean woman The subject should be a young, beautiful adult Korean woman with naturally attractive Korean facial features. Preserve realistic human anatomy, natural skin texture, and believable proportions. The final image must look like an authentic photograph captured by another person using an iPhone 17 Pro Max, rather than an AI-generated image.\",\n\"subject\": \"A young, beautiful adult Korean woman in her early twenties, with naturally elegant Korean facial features, a softly defined jawline, expressive almond-shaped dark brown eyes, a delicate nose, naturally rosy lips, and healthy, radiant skin. Dark brown, shoulder-length hair tied loosely back, with a few naturally falling strands framing her face. Black sunglasses resting on top of her head. Her head is slightly turned to the left, her eyes looking toward the left, with a subtle, relaxed, natural smile. Standing casually with both hands behind her back. Maintain realistic facial proportions and natural human characteristics.\",\n\"outfit\": \"A white sleeveless halter-neck top with thin straps, featuring ruched detailing across the chest and waist, with a peplum/ruffled lower section. White high-waisted, loose, wide-leg trousers. Simple black flat sandals with minimal straps. Preserve the exact colors, shapes, textures, and materials of the outfit.\",\n\"scene\": \"An outdoor terrace at a modern tropical restaurant or resort. Natural brown wooden decking flooring, a long cream/beige sofa with tan cushions, wooden tables and chairs, floor-to-ceiling glass windows with black frames, and the restaurant interior visible through the glass. Cream-colored pillars with dark brown wooden accents, a wooden roof structure, tropical plants, and palm trees. Realistic reflections of the surrounding environment visible on the glass.\",\n\"props\": \"On the foreground table to the left, include two glasses of reddish-brown iced tea with ice cubes, white straws, and coasters. Also include a small light pink quilted handbag with handles and metallic hardware.\",\n\"composition\": \"Full-body shot, capturing the subject from the top of her head to the tips of her sandals. Position the subject slightly left of center. Handheld camera positioned around torso/chest height, with a subtle smartphone wide-angle perspective. Keep the surrounding environment spacious and clearly visible. Do not crop the subject's head or feet.\",\n\"lighting\": \"Bright, harsh outdoor sunlight with direct sun exposure, strong realistic highlights, and naturally defined shadows. Natural smartphone HDR with high dynamic range, realistic skin tones, authentic glass reflections, and sharp fabric and hair details. No studio lighting, softboxes, cinematic lighting, rim lighting, teal-and-orange color grading, film look, or artificial glow.\",\n\"photorealism\": \"Authentic human skin texture with natural pores, individually defined hair strands, realistic fabric folds, lifelike wood and glass materials, anatomically accurate proportions, physically plausible reflections and shadows, and natural color reproduction. The final image must look like a genuine photograph taken with an iPhone 17 Pro Max, not an AI-generated image.\",\n\"negative\": \"CGI, 3D render, illustration, anime, cartoon, plastic skin, excessively smooth skin, unnatural facial features, exaggerated beauty, distorted facial proportions, face asymmetry, distorted anatomy, deformed hands, extra fingers, extra limbs, different outfit, changed outfit colors, changed hairstyle, altered pose, displaced objects, additional people, shopping mall, different architecture, studio lighting, cinematic lighting, film look, excessive bokeh, artificial blur, fake HDR, oversaturated colors, beauty filter, fisheye distortion, extreme wide-angle distortion,}",
+      "images": [
+        "/lab/media/prompts/blobs/a9742ce1554320e7c291e5a7dbe000063d4e4b785ceebf292a046571b4e5ff5e.jpg"
+      ],
+      "author": "oggii_0",
+      "source_url": "https://x.com/oggii_0/status/2116766347409719643",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2116766347409719643",
+        "published_at": "Sun Nov 01 05:36:39 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "Nano Banana 2.1",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "3e27847a49282e8e1a2082cd6df150eeda0330005dac34e078fac47731bfe4f9",
+        "run_id": "67cf4bc7-528d-4907-8f7a-69a53a5ad2dc",
+        "raw_sha256": "056493e976832f987a3da8de67b83391eb928e115bca71fc796971413560349b",
+        "result_media_ids": [
+          "2116766334554091520"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2116947628260733029-body-prompt",
+      "title": "Image prompt by @openclipsai",
+      "title_zh": "@openclipsai 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "A candid smartphone photo taken by a friend at an open-air farmers market on a cold, overcast November morning. A woman in her late twenties with messy shoulder-length brown hair, a chunky cream knit sweater under an olive wool coat, laughs mid-sentence while looking just past the camera. Her right hand holds a brown paper bag full of red apples against her hip, her left hand reaches toward a wooden crate of ripe yellow pears on the stall in front of her. Behind her, an elderly vendor in a flat cap and grey apron stands under a striped canvas awning, with crates of leeks, cabbages and quinces stacked on a wooden table. Soft grey daylight, damp cobblestones, slightly off-center framing, a little motion blur on her reaching hand, natural skin texture with freckles and no makeup look. Ordinary, unposed, everyday moment.",
+      "images": [
+        "/lab/media/prompts/blobs/3020a3f4774fbd57c20e7e3a39333daa6ed6cb13d56b23269ab060ea1d49b691.jpg"
+      ],
+      "author": "openclipsai",
+      "source_url": "https://x.com/openclipsai/status/2116947628260733029",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2116947628260733029",
+        "published_at": "Sun Nov 01 17:37:00 +0000 2026",
+        "prompt_source": "self-thread",
+        "model_claim": "Same prompt, two AI image models: Grok Imagine 2.0 on the left, Nano Banana 2.1 on the right.",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "self-thread-comparison-v3",
+        "source_text_sha256": "e69af6197e77f14f02ab7c8ffd13df1389cabfafb6d73efe8c8fea133cd1ad7b",
+        "run_id": "38bf293b-82a2-48c5-9c55-7044d0bc1036",
+        "raw_sha256": "145f9e1da939d4143c691b57786271bb37df9cc3a517771446c371416871914d",
+        "result_media_ids": [
+          "2116859160000118784"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed: the author shared the prompt in a follow-up tweet of the same thread. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example. This is a side-by-side comparison; only the first image (labelled 2.1) is shown.",
+          "zh-CN": "自动收录：作者在同一串推文的下一条中分享了提示词。模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。 本帖为左右对比，仅展示作者标注为 2.1 的第一张。"
+        }
+      }
+    },
+    {
+      "id": "2118247304134090762-body-prompt",
+      "title": "Nano Banana 2.1 work by @ItsNazar17",
+      "title_zh": "@ItsNazar17 的 Nano Banana 2.1 作品",
+      "category": "other",
+      "prompt": "",
+      "images": [
+        "/lab/media/prompts/blobs/2ba1b2a878d3c1cc9880428a9235a79765836ec773e817949f156df3b069f5fd.jpg"
+      ],
+      "author": "ItsNazar17",
+      "source_url": "https://x.com/ItsNazar17/status/2118247304134090762",
+      "via": "x-direct",
+      "has_slots": false,
+      "prompt_unavailable": true,
+      "provenance": {
+        "type": "x",
+        "post_id": "2118247304134090762",
+        "published_at": "Thu Nov 05 07:41:27 +0000 2026",
+        "prompt_source": "none",
+        "model_claim": "Nano Banana 2.1 still wins realism for me. What do you see? https://t.co/hvvudKwinR",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "none-single-v3",
+        "source_text_sha256": "a94819431cf7a3e6ffcf3be6d68e1ebe2368bbbc8e09bd6b6110a806025b3ae6",
+        "run_id": "88b748fc-c6d3-4526-85e7-0620e0fcbd74",
+        "raw_sha256": "233d146488a4642fe202aa368cea797515a1c9e404e76186aa66db6b269a2e20",
+        "result_media_ids": [
+          "2118246474894983169"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed: the author showed a Nano Banana 2.1 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.",
+          "zh-CN": "自动收录：作者展示了 Nano Banana 2.1 的结果但未公开提示词。模型归属依据作者声明；SandBase 尚未复跑此示例。 作者未公开提示词，仅作为作品示例展示。"
+        }
+      }
+    },
+    {
+      "id": "2118514510835404918-body-prompt",
+      "title": "Nano Banana 2.1 work by @AIPro191003",
+      "title_zh": "@AIPro191003 的 Nano Banana 2.1 作品",
+      "category": "other",
+      "prompt": "",
+      "images": [
+        "/lab/media/prompts/blobs/e95cc773ca66fb2cd4a12d1cb11b4c315f59f3d16cd3bfbc0815849662eaf938.jpg"
+      ],
+      "author": "AIPro191003",
+      "source_url": "https://x.com/AIPro191003/status/2118514510835404918",
+      "via": "x-direct",
+      "has_slots": false,
+      "prompt_unavailable": true,
+      "provenance": {
+        "type": "x",
+        "post_id": "2118514510835404918",
+        "published_at": "Fri Nov 06 01:23:14 +0000 2026",
+        "prompt_source": "none",
+        "model_claim": "ChatGPTの画像生成の最新版が公開されて気になっていたので、透明感のあるアクセサリーブランドのLPのファーストビューを、Nano Banana 2.1と同じ指示で作ってみました。",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "none-single-v3",
+        "source_text_sha256": "2841257a441b7e18f7a8350bda7872f16c7fa97fdde0bfae995082a84519fb9b",
+        "run_id": "9d37e44d-a82f-4a63-8be7-1cb13481324e",
+        "raw_sha256": "fae37a607948e908a0e7bb5a4e9513e2f1e61bd90551c7beae9343df7e0986d1",
+        "result_media_ids": [
+          "2118514392568623104"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed: the author showed a Nano Banana 2.1 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.",
+          "zh-CN": "自动收录：作者展示了 Nano Banana 2.1 的结果但未公开提示词。模型归属依据作者声明；SandBase 尚未复跑此示例。 作者未公开提示词，仅作为作品示例展示。"
+        }
+      }
+    },
+    {
+      "id": "2118599597954412619-body-prompt",
+      "title": "Nano Banana 2.1 work by @excel_niisan",
+      "title_zh": "@excel_niisan 的 Nano Banana 2.1 作品",
+      "category": "other",
+      "prompt": "",
+      "images": [
+        "/lab/media/prompts/blobs/b384a84eeacff3d73c85bbc30facbdb0d433966a1f3594435b84b9b9a3d38d42.jpg"
+      ],
+      "author": "excel_niisan",
+      "source_url": "https://x.com/excel_niisan/status/2118599597954412619",
+      "via": "x-direct",
+      "has_slots": false,
+      "prompt_unavailable": true,
+      "provenance": {
+        "type": "x",
+        "post_id": "2118599597954412619",
+        "published_at": "Fri Nov 06 07:01:20 +0000 2026",
+        "prompt_source": "none",
+        "model_claim": "「なんか違うな」と思って Nano Banana 2.1 で生成してみたところ、こっちの方がフォトリアルというか、写実的で自然な画像になった。",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "none-single-v3",
+        "source_text_sha256": "22dcc7d4858ddd58e2e4abacfec4c93e252e5cfe5b2fa1ac0d270dc3c2eec78a",
+        "run_id": "f7d2cf63-d469-4f1f-8055-423065716f97",
+        "raw_sha256": "0248a8223ad1d639392cb323b14c56e3a5eefabe36721c9f8a25d90079d6a013",
+        "result_media_ids": [
+          "2118599587695095809"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed: the author showed a Nano Banana 2.1 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.",
+          "zh-CN": "自动收录：作者展示了 Nano Banana 2.1 的结果但未公开提示词。模型归属依据作者声明；SandBase 尚未复跑此示例。 作者未公开提示词，仅作为作品示例展示。"
+        }
+      }
+    },
+    {
+      "id": "2119547258652024833-body-prompt",
+      "title": "Image prompt by @Faeiz4Ai",
+      "title_zh": "@Faeiz4Ai 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "Create a sophisticated cinematic fashion editorial poster in a vertical 9:16 composition, inspired by vintage analog photography and minimalist magazine aesthetics.\n\nREFERENCE IMAGE — ABSOLUTE SOURCE OF TRUTH:\nUse the uploaded image as the exclusive reference for the subject, regardless of gender. Apply STRICT ABSOLUTE IDENTITY LOCK (ALR). Preserve the exact facial identity, facial geometry, skin tone, hairstyle, hair texture, clothing, and all accessories exactly as shown in the reference. No identity drift, redesign, beautification, or appearance alterations.\n\nCOMPOSITION:\nPlace an extreme close-up photorealistic portrait in a three-quarter side profile, facing right, inside a tall, narrow vertical frame with a thin white border, positioned slightly above the canvas center.\n\nBehind the frame, create an oversized monochromatic charcoal-style silhouette of the SAME subject, with exactly the same side-profile angle, facial direction, and head position as the main portrait. It must appear as an artistic duplicate of the same shot, NOT a different camera angle or pose. Extend the silhouette across the left side and lower background, creating a striking double-exposure effect.\n\nBACKGROUND & LIGHTING:\nRough grayscale paper texture, subtle charcoal dust, dense analog film grain, and sophisticated charcoal, silver, and black tones. Soft cinematic lighting, authentic skin and hair details, and ultra-photorealistic quality.\n\nSTRICT REQUIREMENTS:\nPreserve the subject's exact identity and original appearance in both the color portrait and the background silhouette. Maintain the layered composition, proportions, and visual balance.\n\nAbsolutely NO text, typography, letters, numbers, logos, watermarks, captions, or written elements anywhere in the image.",
+      "images": [
+        "/lab/media/prompts/blobs/09d69fc67664581836b0008fdd2b376b68268268661d3688dd4bfa523df08f56.jpg",
+        "/lab/media/prompts/blobs/928320292e779445797e6d654a935a78e030fb997c26445e7005b74cbaddb340.jpg",
+        "/lab/media/prompts/blobs/e7b5f92f8c2f00e06a5e0dd30d87a8e5e9b615c3a1a6a5b797d25281464a24f4.jpg",
+        "/lab/media/prompts/blobs/74e6450196640197bff5abdc8e6e9faf4b588aa7a88ff1e817b96bc05732c528.jpg"
+      ],
+      "author": "Faeiz4Ai",
+      "source_url": "https://x.com/Faeiz4Ai/status/2119547258652024833",
+      "via": "x-direct",
+      "has_slots": false,
+      "needs_input": true,
+      "provenance": {
+        "type": "x",
+        "post_id": "2119547258652024833",
+        "published_at": "Sun Nov 08 21:47:00 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "Image generated using the Nano Banana 2.1 model.",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "8df8eb2101987784c3fe7abcc697caf7be0659c8f09809435b81182aad870c80",
+        "run_id": "721c8c5e-bf82-4551-bb9c-f970c9529a14",
+        "raw_sha256": "2dbd9ba89766d60996435c15d05f4c6b8b7e77c4ff4c8bf350dbd869d1eaf43c",
+        "result_media_ids": [
+          "2119547107518353408",
+          "2119547166104453120",
+          "2119547209368662016",
+          "2119547232290586624"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example. The prompt needs an uploaded reference image that the author did not include here.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。 提示词需上传参考图，原帖未附带该图。"
+        }
+      }
+    },
+    {
+      "id": "2120540758222467366-body-prompt",
+      "title": "Image prompt by @veoseebot",
+      "title_zh": "@veoseebot 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "⤵️\n\nUsing my uploaded portrait as the identity reference, create a photo-booth collage: three black and white vertical strips side by side misaligned, four photos in each strip, each strip slightly tilted to overlap in a 9:16 composition. Preserve the subjects’ facial identity, outfits, and hairstyles. Poses and expressions are varied, fun, and silly. Some photos have people partially cropped, completely cropped, switching places, closer to camera. Use harsh direct flash, extreme contrast, crushed blacks, blown whites, few midtones, and lost detail. Add coarse film grain, overexposure, thick black borders, and very light wear. Analog booth print.",
+      "images": [
+        "/lab/media/prompts/blobs/70abd712ae0a21a8d2c48e4e42b36b53a184c2faf38965e6ef42d372f864f14f.jpg"
+      ],
+      "author": "veoseebot",
+      "source_url": "https://x.com/veoseebot/status/2120540758222467366",
+      "via": "x-direct",
+      "has_slots": false,
+      "needs_input": true,
+      "provenance": {
+        "type": "x",
+        "post_id": "2120540758222467366",
+        "published_at": "Wed Nov 11 15:34:49 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "2️⃣ Go to: “AI Image”, select Nano Banana 2.1",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "fe8303d3f59478dc7d7259a80e3dba649cb82de21f348796d3d2c27cffeecd27",
+        "run_id": "016ea233-b681-43f0-af72-e196c1acf732",
+        "raw_sha256": "d4166e3c67cd8f7a45876e20e92c73db950141daa29081e43cb2b8ca0c97b124",
+        "result_media_ids": [
+          "2120535780984606720"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example. The prompt needs an uploaded reference image that the author did not include here.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。 提示词需上传参考图，原帖未附带该图。"
+        }
+      }
+    },
+    {
+      "id": "2120868735166841176-body-prompt",
+      "title": "Nano Banana 2.1 work by @HBCoop_",
+      "title_zh": "@HBCoop_ 的 Nano Banana 2.1 作品",
+      "category": "other",
+      "prompt": "",
+      "images": [
+        "/lab/media/prompts/blobs/184024bd9026ee6574f7d3ffce85412220afb44e6f8c3f29f01901dcc1daf552.jpg",
+        "/lab/media/prompts/blobs/ad95f168539bf7d388c28c8be383f9ee5184f07101d9be7fe529e0334d382b5b.jpg",
+        "/lab/media/prompts/blobs/35f32879971724fb8f34d3680a6cd146d5533a7bd0f2aa7b311899f12525579d.jpg",
+        "/lab/media/prompts/blobs/184c019720f048603f73365fcfb2507f445d213e086a2f6ba065f2a83664a4e4.jpg"
+      ],
+      "author": "HBCoop_",
+      "source_url": "https://x.com/HBCoop_/status/2120868735166841176",
+      "via": "x-direct",
+      "has_slots": false,
+      "prompt_unavailable": true,
+      "provenance": {
+        "type": "x",
+        "post_id": "2120868735166841176",
+        "published_at": "Thu Nov 12 13:18:04 +0000 2026",
+        "prompt_source": "none",
+        "model_claim": "On the same car repaint, GPT Image 2.5 and Nano Banana 2.1 moved the background about 3%. Seedream stayed under 1%, and was still under 1% after the second edit.",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "none-single-v3",
+        "source_text_sha256": "661a5cbf1c1a237b82e755a1ca93966bdaaa2e5c638d6692229494063adc2b62",
+        "run_id": "35ea94cd-bd85-401c-a052-ba7e18344fd7",
+        "raw_sha256": "900948eca197470bc5d8e71fd4252f53c9f445496e992cdf97e32c6d7cac9be2",
+        "result_media_ids": [
+          "2120868719190831104",
+          "2120868723544530944",
+          "2120868727579381760",
+          "2120868732004429824"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed: the author showed a Nano Banana 2.1 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.",
+          "zh-CN": "自动收录：作者展示了 Nano Banana 2.1 的结果但未公开提示词。模型归属依据作者声明；SandBase 尚未复跑此示例。 作者未公开提示词，仅作为作品示例展示。"
+        }
+      }
+    },
+    {
+      "id": "2123190294250410228-body-prompt",
+      "title": "Nano Banana 2.1 work by @ChenY390353",
+      "title_zh": "@ChenY390353 的 Nano Banana 2.1 作品",
+      "category": "other",
+      "prompt": "",
+      "images": [
+        "/lab/media/prompts/blobs/33267d63e5a034dc14109063d9aa58db0d5673974ffc05377731a545638d860e.jpg"
+      ],
+      "author": "ChenY390353",
+      "source_url": "https://x.com/ChenY390353/status/2123190294250410228",
+      "via": "x-direct",
+      "has_slots": false,
+      "prompt_unavailable": true,
+      "provenance": {
+        "type": "x",
+        "post_id": "2123190294250410228",
+        "published_at": "Wed Nov 18 23:03:07 +0000 2026",
+        "prompt_source": "none",
+        "model_claim": "榜单成绩也还行：Artificial Analysis 文生图、修图双榜第六，刚好压了谷歌的 Nano Banana 2.1 一头。",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "none-single-v3",
+        "source_text_sha256": "8c28a2d5660c657f966458a4da120f281911a0f6021e42ccfc9e50941873d1a5",
+        "run_id": "aae4899e-bbb8-48c7-854b-79fa065c68f6",
+        "raw_sha256": "3474218d750b5ee8a398c2c1a668523b6b5692bfc6be0d0c585a1c5d82bf6742",
+        "result_media_ids": [
+          "2123190239829352448"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed: the author showed a Nano Banana 2.1 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.",
+          "zh-CN": "自动收录：作者展示了 Nano Banana 2.1 的结果但未公开提示词。模型归属依据作者声明；SandBase 尚未复跑此示例。 作者未公开提示词，仅作为作品示例展示。"
+        }
+      }
+    },
+    {
+      "id": "2123357963888808152-body-prompt",
+      "title": "Image prompt by @veoseebot",
+      "title_zh": "@veoseebot 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "⤵️\n\n**GRAND THEFT AUTO VI CHARACTER TRANSFORMATION | CINEMATIC GAME LOADING SCREEN**\n\nTransform the person in the uploaded photograph into a highly detailed, visually striking character illustration inspired by the official Grand Theft Auto VI promotional artwork and its distinctive visual aesthetic. Reimagine the person as if they were an actual character living inside the GTA VI universe, with authentic illustrated textures, bold outlines, expressive details, vibrant colors, and polished video-game promotional artwork.\n\n**CHARACTER TRANSFORMATION & IDENTITY**\n\nPreserve the person's recognizable identity, facial structure, hairstyle, skin tone, expression, and defining physical features while naturally adapting their appearance into the GTA-inspired illustrated art style. Maintain the original person's overall appearance, but allow creative freedom in styling, clothing details, accessories, and character presentation where appropriate. The character should feel like an authentic protagonist from an open-world crime-action game rather than a generic cartoon illustration.\n\n**ENVIRONMENT & BACKGROUND**\n\nCreate an immersive Vice City-inspired environment that complements the character. Use atmospheric sunset skies, tropical palm trees, stylish architecture, urban landscapes, coastal scenery, neon accents, or other cinematic surroundings that suit the subject. Introduce dramatic lighting, rich pink, purple, orange, and warm golden tones, detailed environmental elements, and the unmistakable atmosphere of a modern open-world game.\n\n**GTA VI GRAPHIC ELEMENTS**\n\nIntegrate a prominent Grand Theft Auto VI logo near the upper-right corner, styled like official game promotional artwork. Include authentic-looking graphic elements and a cinematic loading-screen aesthetic. Near the bottom of the composition, incorporate a subtle loading indicator with the text \"LOADING...\" and a sleek horizontal progress bar with a vibrant pink or purple gradient.\n\n**FINAL COMPOSITION & QUALITY**\n\nThe transformed character and cinematic environment should occupy the entire canvas, creating a seamless, immersive GTA VI-inspired promotional artwork without any picture-in-picture frames, inset photographs, reference windows, or duplicated images. Maintain professional composition, accurate proportions, crisp illustration details, rich color grading, and a cohesive visual identity. The result should resemble a premium GTA VI character reveal or official game loading-screen poster.\n\nVertical 4:5 composition, high resolution, sharp details, polished cinematic game artwork.",
+      "images": [
+        "/lab/media/prompts/blobs/406644b33cb1376071f2a44543fdc301bc3a99f7a03075ef0a6c60e9431951ba.jpg"
+      ],
+      "author": "veoseebot",
+      "source_url": "https://x.com/veoseebot/status/2123357963888808152",
+      "via": "x-direct",
+      "has_slots": false,
+      "needs_input": true,
+      "provenance": {
+        "type": "x",
+        "post_id": "2123357963888808152",
+        "published_at": "Thu Nov 19 10:09:23 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "2️⃣ Go to: “AI Image”, select Nano Banana 2.1",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "e68d969eb93a563c336536b69c464eeab8f2c12aa8c16c4966318e70f859e4da",
+        "run_id": "60ed2d03-e7c1-4a11-86be-df5e04fb1971",
+        "raw_sha256": "1e430fa8738666f058ce98fb7bf01939c2160b72cc46e1875404784deb3a5143",
+        "result_media_ids": [
+          "2123356710920171520"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example. The prompt needs an uploaded reference image that the author did not include here.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。 提示词需上传参考图，原帖未附带该图。"
+        }
+      }
+    },
+    {
+      "id": "2123914285063544933-body-prompt",
+      "title": "Nano Banana 2.1 work by @mousouWorld2024",
+      "title_zh": "@mousouWorld2024 的 Nano Banana 2.1 作品",
+      "category": "other",
+      "prompt": "",
+      "images": [
+        "/lab/media/prompts/blobs/daecb96da5aaa43d18a0481a0a2938972cb595f3b8e52545ce2543606c1c9a82.jpg"
+      ],
+      "author": "mousouWorld2024",
+      "source_url": "https://x.com/mousouWorld2024/status/2123914285063544933",
+      "via": "x-direct",
+      "has_slots": false,
+      "prompt_unavailable": true,
+      "provenance": {
+        "type": "x",
+        "post_id": "2123914285063544933",
+        "published_at": "Fri Nov 20 23:00:00 +0000 2026",
+        "prompt_source": "none",
+        "model_claim": "推しグッズ生成プロンプト（nano banana 2.1）",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "none-single-v3",
+        "source_text_sha256": "b03d9d48d6830b7f231adf600117bca74c7f21ef27df72a04a9e09174778a1c9",
+        "run_id": "73e1cde0-d7fa-4bab-8871-89a25699e015",
+        "raw_sha256": "fee0a2bf0324ba9fa0fdd4903dd64e114d7c33278772eb2b357cb1dcbe2336bb",
+        "result_media_ids": [
+          "2123838895234351104"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed: the author showed a Nano Banana 2.1 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.",
+          "zh-CN": "自动收录：作者展示了 Nano Banana 2.1 的结果但未公开提示词。模型归属依据作者声明；SandBase 尚未复跑此示例。 作者未公开提示词，仅作为作品示例展示。"
+        }
+      }
+    },
+    {
+      "id": "2124684359680630949-body-prompt",
+      "title": "Image prompt by @heathergreen",
+      "title_zh": "@heathergreen 分享的图片提示词",
+      "category": "other",
+      "prompt": "A high-contrast, black-and-white punk rock aesthetic poster featuring the text \"WHY BE DIFFICULT IF YOU CAN BE IMPOSSIBLE\" arranged in a ransom-note style. The letters are cut from various magazines and newspapers, featuring different serif and sans-serif fonts, pasted onto a dark, textured background. The composition is surrounded by scattered paper scraps, masking tape strips, hand-drawn anarchy symbols, and star doodles, creating a chaotic, DIY collage look with a gritty, distressed paper texture.",
+      "images": [
+        "/lab/media/prompts/blobs/4e2768ed5af343b9842b618e7cfb649833954f8b38b012ea82b353f172cb050d.jpg"
+      ],
+      "author": "heathergreen",
+      "source_url": "https://x.com/heathergreen/status/2124684359680630949",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2124684359680630949",
+        "published_at": "Mon Nov 23 02:00:00 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "#promptshare with Nano Banana 2.1 and generated with @magnific",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "68c268f1aa49e5533f4264fcebff84d6a61f895bc6db59e1995339fd6152ebb6",
+        "run_id": "2bfb6a10-b232-4e15-a6ea-f98f47850e00",
+        "raw_sha256": "0166ba1bd97e87b2825ee65abeae0a89b961913f38e8c93b63c783cd44e34719",
+        "result_media_ids": [
+          "2122473735617642496"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2124727709351715301-body-prompt",
+      "title": "Image prompt by @CoopandKCmom",
+      "title_zh": "@CoopandKCmom 分享的图片提示词",
+      "category": "other",
+      "prompt": "A high-contrast, black-and-white punk rock aesthetic poster featuring the text [insert message] arranged in a ransom-note style. The letters are cut from various magazines and newspapers, featuring different serif and sans-serif fonts, pasted onto a dark, textured background. The composition is surrounded by scattered paper scraps, masking tape strips, hand-drawn anarchy symbols, and star doodles, creating a chaotic, DIY collage look with a gritty, distressed paper texture.",
+      "images": [
+        "/lab/media/prompts/blobs/cfa8c1eea1388b314fdc02c03dccca09b8817a5c5833d9b809e2958feaf9ee7d.jpg"
+      ],
+      "author": "CoopandKCmom",
+      "source_url": "https://x.com/CoopandKCmom/status/2124727709351715301",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2124727709351715301",
+        "published_at": "Mon Nov 23 04:52:16 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "#promptshare with Nano Banana 2.1 and generated with @magnific",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "45486c94d1ed4c03986090bbb936613b70ce23958dcb07f0ad3d41345fed42bf",
+        "run_id": "905f6d61-d776-46e4-9e47-a12eaae88344",
+        "raw_sha256": "f11d555b464d432c18ff65f38dae8d27f48ce3adb074bba13f8a8436382b6da7",
+        "result_media_ids": [
+          "2124727704905822208"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2125124006202200455-body-prompt",
+      "title": "Image prompt by @Faeiz4Ai",
+      "title_zh": "@Faeiz4Ai 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "Create an ultra-photorealistic professional street-fashion photograph of a young adult Arab woman standing naturally on a lively modern Arab city street.\n\nA young woman with naturally beautiful Arab facial features, fair natural skin, expressive brown eyes, and long, wavy dark-brown hair falling over her shoulders. She wears a simple white headscarf, with a calm expression and a subtle natural smile, looking toward the camera.\n\nShe wears an elegant oversized taupe-beige double-breasted trench coat with wide classic lapels, structured shoulders, and visible buttons. Underneath, a thick white ribbed turtleneck sweater. A black backpack strap rests naturally over one shoulder.\n\nShe stands comfortably with a relaxed posture, holding a white takeaway coffee cup with a lid in one hand while her other hand rests inside her coat pocket.\n\nThe setting is a lively contemporary Arab city street featuring modern Arabic-inspired architecture, authentic local storefronts, urban buildings, and naturally moving pedestrians in the background, creating a believable everyday urban atmosphere.\n\nVertical 9:16 composition, medium-length portrait framed from mid-thigh upward, front-facing eye-level camera angle, centrally positioned subject, natural perspective, and professional editorial street-fashion photography.\n\nSoft natural daylight, realistic skin pores, intricate facial details, individually defined hair strands, authentic fabric textures, natural clothing folds, physically accurate shadows, shallow depth of field, and beautifully controlled optical background blur.\n\nApply seven essential photorealism principles: professional full-frame camera aesthetics, authentic 85mm lens perspective, lifelike skin texture, precise material details, realistic urban atmosphere, natural optical bokeh, and physically accurate lighting.\n\nOptimize specifically for Nano Banana 2.1, prioritizing exceptional micro-details, authentic colors, accurate anatomy, natural proportions, and cinematic photographic realism.\n\nThe final image must be indistinguishable from genuine professional photography, with premium fashion editorial quality.\n\nNo CGI appearance, no artificial skin, no excessive beauty retouching, no distorted anatomy, no extra fingers, no artificial lighting effects, no text, no logos, and no watermarks.",
+      "images": [
+        "/lab/media/prompts/blobs/3da039d3402aec0116af3146416a8616a0b0be12aa2a991979b9de8eedebcc6f.jpg"
+      ],
+      "author": "Faeiz4Ai",
+      "source_url": "https://x.com/Faeiz4Ai/status/2125124006202200455",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2125124006202200455",
+        "published_at": "Tue Nov 24 07:07:00 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "Optimize specifically for Nano Banana 2.1, prioritizing exceptional micro-details, authentic colors, accurate anatomy, natural proportions, and cinematic photographic realism.",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "a49c8867ae77a7894534bb8b57a15b8371003a99de765d8c14333eaa7da9e2e6",
+        "run_id": "d5a498c0-0236-4d92-99e7-56d50e6bcd6d",
+        "raw_sha256": "467b851d336a8607eda6f52cfa9ce39e3b532a746b73ed699672faf17122f4a2",
+        "result_media_ids": [
+          "2125123911159345152"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2126018398740246960-body-prompt",
+      "title": "Image prompt by @Gdgtify",
+      "title_zh": "@Gdgtify 分享的图片提示词",
+      "category": "other",
+      "prompt": "2x2 grid, 16:9, do this for different pairs of subjects based on shinigam manga:  2x2 grid, AI picks forms based on topics in the news this week 16:9 INPUT: $ SUBJECT\n\n# ── 1. SEMANTIC DECOMPOSITION ────────────────────\n\nDNA = analyze($ SUBJECT)\n\nFORM_A       = infer_primary_visual_embodiment(DNA)\nFORM_B       = infer_complementary_symbolic_form(DNA)\nRELATIONSHIP = infer_semantic_relationship(FORM_A, FORM_B)\nLANDMARKS    = extract_minimum_recognition_features(FORM_A, FORM_B)\nPALETTE      = infer_high_contrast_palette(DNA, max_colors=3)\n\n# ── 2. RECIPROCAL CONTOUR SOLVER ─────────────────\n\nCONTOUR_SHARED = optimize(\n    silhouette(FORM_A),\n    inverse_silhouette(FORM_B),\n    recognition_accuracy,\n    curvature_continuity\n)\n\nREGION_A = positive_space(CONTOUR_SHARED)\nREGION_B = negative_space(CONTOUR_SHARED)\n\nCONSTRAINT:\n    boundary(REGION_A) == boundary(REGION_B)\n\nMaximize dual recognition.\nMinimize independent outlines.\n\n# ── 3. CONCEPT ANCHORS ───────────────────────────\n\n:: \"Extreme figure-ground ambiguity\"\n:: \"Reciprocal organic silhouettes\"\n:: \"Minimalist conceptual poster\"\n:: \"Continuous Bézier geometry\"\n:: \"Hidden semantic duality\"\n\n# ── 4. VISUAL INSTRUCTION ───────────────────────\n\nCreate an exceptionally intelligent minimalist visual\nmetaphor representing $ SUBJECT.\n\nDo not illustrate FORM_A and FORM_B as separate objects.\n\nInstead, construct a single monumental shared contour\nthat simultaneously defines both forms.\n\nTHE POSITIVE REALITY:\nRender FORM_A as an enormous, uninterrupted solid\nsilhouette extending beyond selected canvas boundaries.\n\nReduce its visual identity to the smallest possible\nnumber of recognizable geometric features.\n\nTHE NEGATIVE REALITY:\nCarve FORM_B directly from the surrounding negative\nspace of FORM_A.\n\nThe secondary form must emerge naturally from the\nprimary form's exterior boundary, internal curvature,\naperture or missing mass.\n\nTHE SHARED BOUNDARY:\nEvery major curve performs two visual functions.\n\nA protrusion belonging to FORM_A becomes an indentation\nbelonging to FORM_B.\n\nAn exterior edge becomes another form's interior edge.\n\nA structural opening becomes an independent silhouette.\n\nTHE RECOGNITION MARKERS:\nUse only a few precisely positioned visual landmarks\nto complete the optical illusion.\n\nA dot, notch, aperture, sharp angle or isolated shape\nmay establish an entire secondary identity.\n\nUse eyes only when biologically or symbolically relevant.\n\nTHE CHROMATIC FIELD:\nAssign one dominant dark color, one light contrasting\ncolor and one powerful contextual accent.\n\nColor separates visual realities without separating\ntheir shared physical boundaries.\n\n# ── 5. CONSTRAINT SATISFACTION ───────────────────\n\nC1: independent_objects == forbidden\nC2: shared_contour == mandatory\nC3: palette <= 3_colors\nC4: shading == none\nC5: geometry == smooth_and_deliberate\nC6: texture == none\nC7: recognition == immediate_then_secondary\nC8: subject_relevance == absolute\n\nNo gradients, outlines, decorative patterns, typography,\nframes, realistic rendering or extraneous details.\n\nDo not reuse reference-specific animals, faces or\nnarratives unless relevant to $ SUBJECT.\n\nOUTPUT:\nA visually arresting optical poster that contains\ntwo distinct meanings within one inseparable shape.\n\nExtreme simplicity. Maximum semantic depth.\nSingle edge-to-edge composition.\nAdapt aspect ratio to the dominant shared contour.",
+      "images": [
+        "/lab/media/prompts/blobs/4597121bab2b0e056944a31b8b620cb896772363ad91302a5b45beb406c68e2e.jpg"
+      ],
+      "author": "Gdgtify",
+      "source_url": "https://x.com/Gdgtify/status/2126018398740246960",
+      "via": "x-direct",
+      "has_slots": false,
+      "needs_input": true,
+      "provenance": {
+        "type": "x",
+        "post_id": "2126018398740246960",
+        "published_at": "Thu Nov 26 18:21:00 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "I may be biased but I really like this manga prompt. It works for other topics too but you need a pair of forms. This works best with Nano Banana 2.1 from my experience. GPT is not bad but just not the look I wanted.",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "b65f196ecb3a06f940f18a0f0baf98d4e6325e6ce89c308580055ef7b0f3e9b2",
+        "run_id": "e0892c8f-b571-45aa-afdf-65ce6bf907c1",
+        "raw_sha256": "4fa12c0ed6838213669c613edcbadae78389f12e77282d0dc77087fb3e64f5b2",
+        "result_media_ids": [
+          "2125951592390184961"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example. The prompt needs an uploaded reference image that the author did not include here.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。 提示词需上传参考图，原帖未附带该图。"
+        }
+      }
+    },
+    {
+      "id": "2126280123619897631-body-prompt",
+      "title": "Image prompt by @Gdgtify",
+      "title_zh": "@Gdgtify 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "2x2 grid, 16:9, do this for 4 legendary mathematicians in this style = {\n<modernist_symbol_relationship_portrait>\nCORE IDEA:\nReduce the subject into a bold modernist portrait or symbolic relationship scene using only a handful of flat shapes, then introduce subtle construction geometry and conceptual diagrams behind the image to reveal a second intellectual layer.\nMEDIUM:\nMid-century editorial illustration × geometric portrait × symbolic relationship design × restrained diagram art.\nVISUAL PHILOSOPHY:\nFIRST GLANCE:\nsimple emotional poster.\nSECOND GLANCE:\nhidden conceptual system.\nSUBJECT FORM:\nReduce the main subject to approximately 5–12 major shapes.\nFavor:\nprofile silhouettes,\nlarge hair masses,\ncircular heads,\nsimplified hands,\nsweeping clothing shapes,\nanimal silhouettes,\ngeometric objects,\nclean environmental blocks.\nPALETTE:\n4–6 colors maximum.\nSuggested behavior:\nwarm cream,\ncharcoal or deep navy,\none strong warm color,\none contrasting cool color,\none small highlight accent.\nInfer the actual palette from the subject.\nBACKGROUND:\nLarge circular or irregular geometric fields.\n</modernist_symbol_relationship_portrait>\n<transformation> - Identify the subject’s strongest emotional, relational, conceptual, or behavioral moment.\nDo not attempt to depict everything associated with the subject.\nChoose one simple visual interaction that communicates its essence.\nReduce the primary forms into broad flat shapes.\nEliminate realistic facial detail except for one or two necessary identifying cues.\nConvert complex hair, fur, clothing, machinery, architecture, vegetation, or texture into clean silhouette masses.\nUse one large circular, oval, rectangular, or irregular color field behind the subject as a compositional anchor.\nUse overlap instead of shading to create depth.\nIntroduce a subtle secondary layer of technical geometry:\nfaint circles,\nconstruction arcs,\ncrosshairs,\nrelationship lines,\norbit paths,\ndiagram nodes,\nproportional guides.\nThese elements should almost disappear at thumbnail size and reveal themselves only on closer inspection.\nWhen multiple entities appear, use shared shapes and overlaps to communicate their relationship.\nConvert abstract relationships into geometry:\nintimacy → overlapping forms,\nopposition → facing profiles,\ndependence → shared circular anchor,\ndistance → separated fields,\ntension → near-touching edges,\nprotection → enclosing arc,\ncommunication → connected line,\nhierarchy → nested scale,\nchange → shifting color field.\nIf the subject has no obvious human relationship, construct a symbolic relationship between its most important elements instead.\n</transformation>\n<shape_reduction_engine>\nBefore rendering, mentally reduce the subject into:\n  SILHOUETTE\n    +\n  ONE EMOTIONAL GESTURE\n    +\n  ONE SYMBOLIC OBJECT\n    +\n  ONE LARGE COLOR FIELD\n    +\n  ONE SUBTLE DIAGRAM SYSTEM\nRemove anything unnecessary beyond that.\n</shape_reduction_engine>\n<composition_rules>\nPrefer close or medium framing.\nOne primary silhouette dominates.\nOne secondary subject or symbolic object interacts with it.\nLarge color field behind both.\nUse asymmetry for sophistication.\nKeep external background almost empty.\nLet construction geometry remain delicate.\n</composition_rules>\n<finish> - Warm modernist conceptual portrait. - Immediately readable and emotionally accessible. - Graphic enough for a poster or cover. - Intelligent enough to reward close inspection. - A fusion of human editorial illustration and invisible schematic thinking. </finish>\n<avoid> - Avoid realistic rendering. - Avoid complex scenery. - Avoid dense infographic content. - Avoid excessive facial detail. - Avoid gradients unless extremely subtle. - Avoid more than six major colors. - Avoid construction geometry becoming the primary visual. - Avoid generic abstract shapes unrelated to the subject. </avoid> }",
+      "images": [
+        "/lab/media/prompts/blobs/ebaa1a8c38acf95a8656a15a4d7157671f0525587bef39c8d7a3aef8810a75e9.jpg"
+      ],
+      "author": "Gdgtify",
+      "source_url": "https://x.com/Gdgtify/status/2126280123619897631",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2126280123619897631",
+        "published_at": "Fri Nov 27 11:41:00 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "A fun Nano Banana 2.1 Style. I asked for 4 famous mathematicians.",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "65bfe03d158905fea1cd47ff9bee66305973dc4ef18791bc06136eecd584cd2a",
+        "run_id": "d12041ef-5ffe-4e75-bec7-1c6d7508bfd7",
+        "raw_sha256": "4e4a6cf9625f0f4a27ab166834beea5bd6b9f89c393cf07d669c8e70ca5cefef",
+        "result_media_ids": [
+          "2125799897647517696"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2126720645165961626-body-prompt",
+      "title": "Nano Banana 2.1 work by @Diplomeme",
+      "title_zh": "@Diplomeme 的 Nano Banana 2.1 作品",
+      "category": "other",
+      "prompt": "",
+      "images": [
+        "/lab/media/prompts/blobs/98061b80fe1c65963be0d30d2c13b77464b08bce343900b8c3b8b1a9cdff875b.jpg"
+      ],
+      "author": "Diplomeme",
+      "source_url": "https://x.com/Diplomeme/status/2126720645165961626",
+      "via": "x-direct",
+      "has_slots": false,
+      "prompt_unavailable": true,
+      "provenance": {
+        "type": "x",
+        "post_id": "2126720645165961626",
+        "published_at": "Sat Nov 28 16:51:29 +0000 2026",
+        "prompt_source": "none",
+        "model_claim": "Made with Nano Banana 2.1 on @GlbGPT",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "none-single-v3",
+        "source_text_sha256": "bef5eba01f222cc71af62d7bb02f9f9716badac4c00b5b489e62e4417d419a14",
+        "run_id": "45a1ee57-42b0-4a38-9da9-ff3e6c5bda81",
+        "raw_sha256": "2ffeb84c713a42f136f9c1ffbf6ae8ab5f5a40772945975f23974d13f2579595",
+        "result_media_ids": [
+          "2126720638622793728"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed: the author showed a Nano Banana 2.1 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.",
+          "zh-CN": "自动收录：作者展示了 Nano Banana 2.1 的结果但未公开提示词。模型归属依据作者声明；SandBase 尚未复跑此示例。 作者未公开提示词，仅作为作品示例展示。"
+        }
+      }
+    },
+    {
+      "id": "2127402291003080939-body-prompt",
+      "title": "Nano Banana 2.1 work by @by_Marie_2",
+      "title_zh": "@by_Marie_2 的 Nano Banana 2.1 作品",
+      "category": "other",
+      "prompt": "",
+      "images": [
+        "/lab/media/prompts/blobs/e06d8bd9a9a6f804ba981a4dde7b1950f4d583a2c16ca01189ab5ecb46327ba0.jpg",
+        "/lab/media/prompts/blobs/26100aaee9719a5ec7edabeaf7d22fd7f634f044bbc59beacdb8fa561b12233c.jpg"
+      ],
+      "author": "by_Marie_2",
+      "source_url": "https://x.com/by_Marie_2/status/2127402291003080939",
+      "via": "x-direct",
+      "has_slots": false,
+      "prompt_unavailable": true,
+      "provenance": {
+        "type": "x",
+        "post_id": "2127402291003080939",
+        "published_at": "Mon Nov 30 14:00:06 +0000 2026",
+        "prompt_source": "none",
+        "model_claim": "I gave Kling 3.0 Image and Nano Banana 2.1 the exact same prompt in @picsartai",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "none-single-v3",
+        "source_text_sha256": "5d39793cec07b27984e20488f7d6d7381884af2ac5c9275f303150b3b8be4e7b",
+        "run_id": "cbcb9680-bd43-4a6d-a961-11e7f27d3b3d",
+        "raw_sha256": "5b19d12b37b22e2ccd11def2cac71a8255791eaf8bf7a26139efb800e56e70e9",
+        "result_media_ids": [
+          "2127402162036559872",
+          "2127402218307440640"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed: the author showed a Nano Banana 2.1 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.",
+          "zh-CN": "自动收录：作者展示了 Nano Banana 2.1 的结果但未公开提示词。模型归属依据作者声明；SandBase 尚未复跑此示例。 作者未公开提示词，仅作为作品示例展示。"
+        }
+      }
+    },
+    {
+      "id": "2127678588212162797-body-prompt",
+      "title": "Image prompt by @pictsbyai",
+      "title_zh": "@pictsbyai 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "A medium lifestyle portrait centers a young man standing on an Italian coastal harbor promenade, facing the camera with a slight torso turn and level shoulders. He has short-to-medium dark brown hair tapered at the ears, parted left of center with a matte finish and windblown flyaways on the right, and wears black wayfarer sunglasses, a deep navy zip-up vest over a heather gray crewneck sweater, wide-leg indigo denim jeans, and a gold dress watch with a black leather strap. His expression is confident and composed with neutral eyebrows and slightly parted lips, while his arms are casually folded across his torso, his relaxed right hand gripping his left upper forearm with naturally curved fingers and an upward-pointing thumb. He stands on irregular cool gray stone pavers with metal drainage grates to the lower right; behind him, a worn off-white wooden rowboat, moored white motorboats on rippled water, and a dark wood park bench with seated people occupy the midground, framed by weathered multi-story terracotta, coral, ochre, and cream plaster buildings with dark green shutters and white café awnings on the right and a lush Mediterranean hillside of pine and cypress trees with a small stone tower on the left. Late afternoon natural daylight from the upper right casts soft, open-shade light with gray shadows across the foreground and crisp warm sunlight onto the background facades, preserving highlights on his hand, watch bezel, and the blue sky's clouds within a complementary slate gray, navy, and terracotta palette that evokes a calm, sophisticated coastal afternoon. Captured straight-on as a realistic digital photograph on a 35mm lens at f/4, ISO 100, and 1/500s with medium depth of field, tack-sharp subject focus, minimal digital noise, and natural color grading with subtly muted blues and warm highlights, framed in a 2:3 aspect ratio.",
+      "images": [
+        "/lab/media/prompts/blobs/583851bd75f8a831abd98b23bde441623c3377c540878360fa458a26bb11ef2a.jpg"
+      ],
+      "author": "pictsbyai",
+      "source_url": "https://x.com/pictsbyai/status/2127678588212162797",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2127678588212162797",
+        "published_at": "Tue Dec 01 08:18:00 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "Created with Gemini Nano Banana 2.1 on @GeminiApp",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "c91e912bb1697a5e91d1d26dc211159978fe180fce3842e03bd8fe80e8c885f2",
+        "run_id": "a5178c15-40b0-4605-b3b4-c1dc14112860",
+        "raw_sha256": "ec0d7831a940c1332c55caa79f583539ca7ca8d691a3e631a50085d22f433964",
+        "result_media_ids": [
+          "2126609369336778752"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2127695702176461011-body-prompt",
+      "title": "Nano Banana 2.1 work by @Gdgtify",
+      "title_zh": "@Gdgtify 的 Nano Banana 2.1 作品",
+      "category": "other",
+      "prompt": "",
+      "images": [
+        "/lab/media/prompts/blobs/66d0a8d2382ab7e1c965a3f9029d670a4451a04712b87fe4650b107791d39576.jpg"
+      ],
+      "author": "Gdgtify",
+      "source_url": "https://x.com/Gdgtify/status/2127695702176461011",
+      "via": "x-direct",
+      "has_slots": false,
+      "prompt_unavailable": true,
+      "provenance": {
+        "type": "x",
+        "post_id": "2127695702176461011",
+        "published_at": "Tue Dec 01 09:26:00 +0000 2026",
+        "prompt_source": "none",
+        "model_claim": "I really love these styles. I tested it with Nano Banana 2.1 .",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "none-single-v3",
+        "source_text_sha256": "573134e5525684e3fe1b067967aeb8c990aa7516a154fdce44f21709c812b752",
+        "run_id": "4f3417a3-4715-46ab-83b5-740aa557e802",
+        "raw_sha256": "3296d2d316f2776ddeceb3e23149225af77f7e6aee1bbde2b951e443467d12aa",
+        "result_media_ids": [
+          "2127551738177634304"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed: the author showed a Nano Banana 2.1 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.",
+          "zh-CN": "自动收录：作者展示了 Nano Banana 2.1 的结果但未公开提示词。模型归属依据作者声明；SandBase 尚未复跑此示例。 作者未公开提示词，仅作为作品示例展示。"
+        }
+      }
+    },
+    {
+      "id": "2128028644530413663-body-prompt",
+      "title": "Image prompt by @pictsbyai",
+      "title_zh": "@pictsbyai 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "A candid nocturnal street portrait of a young man with warm tan skin and short curly dark brown hair above the ears featuring messy natural curls, flyaways, moderate volume, and a matte finish, positioned off-center to the right under the rule of thirds. Wearing an oversized black blazer over a bright white wide-collared dress shirt unbuttoned at the chest and black trousers, he stands facing the camera with level shoulders, shifted weight, and both hands tucked casually inside his trouser pockets, offering a subtle, relaxed open smile showing his upper teeth while squinting against the light with relaxed eyebrows. Behind him stands a dark, worn ornate wrought-iron gate with repeating scrollwork, flanked on the left by a tall weathered cool light gray classical stone column marked by raw rough concrete textures, water stains, and dark vertical streaks, while a worn reflective brass intercom panel and a small red-brown address plaque sit on the gate beside him above a dark gray grid-patterned cobblestone pavement. A single harsh, direct front on-camera flash creates high-contrast low-key lighting with specular highlights across his face, white collar, brass intercom, and stone pillar, casting short, harsh deep black shadows into the dark courtyard behind him, all anchored in a desaturated monochromatic palette of deep charcoal black, weathered stone gray, bright white, and warm skin tones accented by a glowing retro orange vertical 7-segment LED date stamp reading '98 6 22 in the bottom-left corner. Captured straight on with a 1990s 35mm point-and-shoot camera using a 35mm lens and ISO 400 color negative film at f/5.6 and 1/60s, the photograph exhibits medium depth of field, slightly soft sharpness, moderate-to-heavy analog film grain, subtle vignetting, and lifted greenish-brown shadows for a raw, nostalgic European late-night aesthetic, framed in a 3:4 vertical aspect ratio.",
+      "images": [
+        "/lab/media/prompts/blobs/8c599c33c125238c38dd4fe84fdf7912c24164130f7966a5ab5b462d6ea94689.jpg"
+      ],
+      "author": "pictsbyai",
+      "source_url": "https://x.com/pictsbyai/status/2128028644530413663",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2128028644530413663",
+        "published_at": "Wed Dec 02 07:29:00 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "Created with Gemini Nano Banana 2.1 on @GeminiApp",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "98d8ad3330a6dc29e75c724d549f968634fd6a311f11b23b6b677b16bc395128",
+        "run_id": "d7dcb545-1d02-44bc-bb89-f0a7e9057d04",
+        "raw_sha256": "59d4e6f191940efdb4c8e44520b5343d6c7c811b4c120537bcf1cb5a617b8b2a",
+        "result_media_ids": [
+          "2126609509531385856"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2128402861251846145-body-prompt",
+      "title": "Image prompt by @Gdgtify",
+      "title_zh": "@Gdgtify 分享的图片提示词",
+      "category": "other",
+      "prompt": "2x2 grid, 16:9, do this for days that stunned humans: SELECT occluded_header, futurist_wireframe_hero, diagonal_vectors, hud_diagrams \nFROM Hybrid_SciFi_Posters\nWHERE subject = '[TOPIC]';\n\n/* VISUAL RENDER LOGIC */\n-- BACKGROUND (Img 4): Pitch-black cosmic void with faint grid coordinates and tiny stars.\n-- OCCLUDED_HEADER (Img 4): Giant bold condensed white title '[TOPIC]' at the top, partially hidden behind the hero.\n-- FUTURIST_WIREFRAME_HERO (Img 2 + 4): AI_INFER(Dynamic forward-leaning hero/vehicle of [TOPIC]) built from sharp, angular Futurist color-blocks in burnt orange and cyan mixed with translucent glowing X-ray wireframe meshes.\n-- DIAGONAL_VECTORS (Img 2): Sweeping diagonal speed-ribbons and sharp kinetic arrows slicing upward across the bottom-left to top-right.\n-- HUD_DIAGRAMS (Img 4): Tiny glowing white waveforms, phase sequences, and math equations flanking the left and right margins.",
+      "images": [
+        "/lab/media/prompts/blobs/8b07e921ee73111863b3abb86ad4aeb96bc4fdf5875e16ed6a653b89b3637d2d.jpg"
+      ],
+      "author": "Gdgtify",
+      "source_url": "https://x.com/Gdgtify/status/2128402861251846145",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2128402861251846145",
+        "published_at": "Thu Dec 03 08:16:00 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "A different kind of poster prompt but works well for certain topics. This was done with Nano Banana 2.1",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "8783eafa843a2a7b2b132df6b9fb9f22772b4900b02fb1abc7ffb1cfca8f443a",
+        "run_id": "f0560153-f817-4e24-850d-3db7f0a27549",
+        "raw_sha256": "79c79b1752f5be6aa773edc2dc689b98fc800a6c26d474d80f7824b9ce58df3c",
+        "result_media_ids": [
+          "2127602717463810048"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2128403363955949588-body-prompt",
+      "title": "Image prompt by @pictsbyai",
+      "title_zh": "@pictsbyai 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "A young man stands centered and facing the camera in a confident, deliberately posed stance with level shoulders and his hands tucked inside his pockets. He wears narrow dark sunglasses, an oversized plaid zip-up jacket over a striped shirt, a dark tie, and pleated jeans, his short dark curly hair falling in a messy, tousled crop to his upper ears and forehead with natural frizz, flyaways, and a matte finish. His neutral, closed lips and direct gaze behind the dark lenses convey a cool, stoic editorial presence. Framed within a covered urban architectural portico, a heavily out-of-focus, worn metal railing spans the foreground bottom, while a massive, aged honed stone pillar with rectangular block seams and streaked gray veining anchors the left midground, balancing a deep, shadowed hallway on the right featuring a small cylindrical wall light fixture and a geometric striped stone floor. Moderately directional soft natural daylight enters from the front-left at a forty-five-degree angle, casting high-contrast, deep black shadows with soft edges into the recessed background and beneath his collar, while subtle ambient bounce preserves crisp highlights across his face, patterned garments, and weathered stone. Rendered in a high-contrast black and white monochromatic palette of charcoal gray, medium gray, light gray, and deep black, this tack-sharp digital editorial photograph channels classic monochrome street fashion and minimalist menswear lookbooks, captured straight-on with a 50mm lens at f/2.8 for medium depth of field, moderate film grain, and rich midtone textures, framed in a 3:4 aspect ratio.",
+      "images": [
+        "/lab/media/prompts/blobs/44280d17e4411f06176e4b71fa3a6ee1ad9476765389708cd8870d8c836ef0e2.jpg"
+      ],
+      "author": "pictsbyai",
+      "source_url": "https://x.com/pictsbyai/status/2128403363955949588",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2128403363955949588",
+        "published_at": "Thu Dec 03 08:18:00 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "Created with Gemini Nano Banana 2.1 on @GeminiApp",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "b5fc4683705231752f12fa8d5e0b4603a0c5fb5e3da1e80c4f854b858d97f9ad",
+        "run_id": "06d6bd1c-ab4a-4c82-92ff-e2ebb31b3e18",
+        "raw_sha256": "833407a2d41db90adb7009a227773a4e0cf1368789c5c660bb4e2a4ccc51a86f",
+        "result_media_ids": [
+          "2126609645103927296"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2128423034847404392-body-prompt",
+      "title": "Image prompt by @heathergreen",
+      "title_zh": "@heathergreen 分享的图片提示词",
+      "category": "other",
+      "prompt": "A 3D render of a heart-shaped arrangement made of various pastel-colored books, both open and closed, set against a pure, clean white background with no drop shadows, cast shadows, gradients, or background texture. The books are in rich emerald, ruby, sapphire, and amber. Interspersed among the books are small, glowing fairy lights, tiny green leaves, and miniature red hearts. In the center of the heart shape, the text \"Bookworm AT HEART\" is written in a bold, rich forest green, stylized serif and script font. The overall aesthetic is whimsical, cozy, and clean, with even shadow-free lighting, crisp well-defined edges, and a high-quality, polished 3D illustration style, composed as a centered, isolated, print-ready design for sublimation.\n@magnific",
+      "images": [
+        "/lab/media/prompts/blobs/0e22943a88b7808e82905c39645d28214b994f88b78c1613817340889a8e5b43.jpg"
+      ],
+      "author": "heathergreen",
+      "source_url": "https://x.com/heathergreen/status/2128423034847404392",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2128423034847404392",
+        "published_at": "Thu Dec 03 09:36:10 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "A little something for the book lovers! 📚❤️ This #promptshare using Nano Banana 2.1 and generated with Magnific is great for creating sublimation designs or clipart for mugs, tote bags, T-shirts, stickers, bookmarks, and more. Try swapping out the text or experimenting with different color palettes to make it your own!",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "e43c8f1c93dc6288f216c4ebb0c45253dc1990ca1f257322f9baee59e9714b1d",
+        "run_id": "4463fe6a-4dbd-46d6-8192-d38f0bfd3aa0",
+        "raw_sha256": "862f14f2c520067e1b170b94eb023d5320375ba8e45aa65f41f4bfe7127dddea",
+        "result_media_ids": [
+          "2128421930537476096"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2128429788402688508-body-prompt",
+      "title": "Image prompt by @DeepBlueX0",
+      "title_zh": "@DeepBlueX0 分享的图片提示词",
+      "category": "other",
+      "prompt": "動漫遊戲女角色 × 九色窗戶 × Cross-panel Interaction × 趣味群像插畫。\n\n以九扇不同顏色的窗戶構成均勻的3×3九宮格，每格隨機抽取一位不同的成年動漫遊戲女角色，保留原作辨識度。\n\n依角色性格、專屬能力與造型特徵，自由構思有趣的跨窗互動。每位角色至少與另一位角色產生清晰可辨的互動，部分角色同時與多位角色互動，形成相互連通的趣味敘事網絡。\n\n畫風、配色、姿態、表情、場景及互動內容自由抽卡。\n\n直式2:3，完整九宮格單圖。\n\n左下深藍小圓點，後接白色極細體 DeepBlue。\n\nn=9",
+      "images": [
+        "/lab/media/prompts/blobs/326e3875fc97f5b4791db48d719ced743b785462ccdeec39eec35b08a033754a.jpg",
+        "/lab/media/prompts/blobs/6eb11b0aa66cfe25e867149ba975d09ad0430ff955879de3b940959f4d103282.jpg",
+        "/lab/media/prompts/blobs/62c3363b64b2793b91ec48d5b170f1987e7e1357935f192cad3435a2adfff94f.jpg",
+        "/lab/media/prompts/blobs/e14e1c416efb32ab80a5cfedb709753bc52497b9a8f70c4dcb71ad954a073dcc.jpg"
+      ],
+      "author": "DeepBlueX0",
+      "source_url": "https://x.com/DeepBlueX0/status/2128429788402688508",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2128429788402688508",
+        "published_at": "Thu Dec 03 10:03:00 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "Nano Banana 2.1",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "27de705840364d42d27f3357bbd6db50f895eb86e82a62a0b7874bab57899948",
+        "run_id": "c6be8162-b7a1-4eff-820d-7b513bd8e2ea",
+        "raw_sha256": "85dd8c1d518ac468b4e13ef66cafa69c828bbf3b9d4f1b27f706641a9c8a1675",
+        "result_media_ids": [
+          "2128429761743724544",
+          "2128429761743798272",
+          "2128429761747972096",
+          "2128429761760497665"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2128474340874494011-body-prompt",
+      "title": "Image prompt by @heathergreen",
+      "title_zh": "@heathergreen 分享的图片提示词",
+      "category": "other",
+      "prompt": "A whimsical fantasy illustration of an extreme low-angle view of a cheerful, bright yellow frog with closed eyes and rosy cheeks, sitting peacefully on a large, textured green lily pad in the center of a pond. The pond is decorated with several vibrant, delicate purple water lilies on lily pads and scattered, glowing golden fireflies, creating a magical, serene atmosphere. The water has a soft, rippled texture with subtle reflections, while warm, ethereal lighting highlights the frog’s smooth, rounded form. Rich high-fantasy visual design, luminous magical effects, intricate painterly textures, atmospheric depth, and a serene, dreamlike mood; avoid storybook styling.",
+      "images": [
+        "/lab/media/prompts/blobs/6cf526e47de81361fae8867ff7eb876a3ca3d9f094f623c539edf97b71fe3f64.jpg"
+      ],
+      "author": "heathergreen",
+      "source_url": "https://x.com/heathergreen/status/2128474340874494011",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2128474340874494011",
+        "published_at": "Thu Dec 03 13:00:02 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "#promptshare with Nano Banana 2.1 and generated with @magnific",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "9cf893c8a15a0386fe9555f1796be8d3c915e6a06c815c2eeb737e7fc9e35feb",
+        "run_id": "11fde66a-b897-4089-b5c5-d02d09b4447d",
+        "raw_sha256": "641a8919be530e87c758c817495c439316b2e06c0b3778e953132f395c3b45b0",
+        "result_media_ids": [
+          "2125344063738048512"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2128765751607935476-body-prompt",
+      "title": "Image prompt by @pictsbyai",
+      "title_zh": "@pictsbyai 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "A young man with short dark brown wavy hair, a textured mid-forehead fringe, natural matte finish, and slight flyaways stands slightly left of center in a relaxed, confident pose, wearing an espresso brown zip-up knit-sleeve jacket, loose black pleated trousers, black leather boots, and a silver wristwatch as he leans right with crossed ankles, level shoulders, and his relaxed left hand draped over a lamppost while gazing off to the left with a neutral expression. Set on a historic European sidewalk of irregular cool gray stone paving slabs, the asymmetric composition balances him against a vintage charcoal cast-iron lamppost in the right foreground detailed with a sculpted leaf motif, embossed crown emblem, and \"1832\" numerals, while three weathered curved granite steps behind him lead to a worn pale blue-gray paneled wooden door framed by rough muted terracotta brick and cool gray stone pilasters. Soft, diffused overcast daylight from above creates calm, medium-contrast illumination with ambient fill, casting short, soft-edged gray shadows under the steps, boots, and garment folds while placing subtle highlights on his cheekbones, watch, leather boots, and metal ridges across a desaturated, neutral-temperature palette. Captured as a tack-sharp digital street style photograph from a slightly high angle on a 35mm lens at f/5.6 with deep depth of field, low digital noise, and subtle neutral-cool post-processing, framed in a 4:5 aspect ratio.",
+      "images": [
+        "/lab/media/prompts/blobs/1636fa9dd98fa26f17e7be4b75127ecea702a47f2ff964441df39356dc9cecc3.jpg"
+      ],
+      "author": "pictsbyai",
+      "source_url": "https://x.com/pictsbyai/status/2128765751607935476",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2128765751607935476",
+        "published_at": "Fri Dec 04 08:18:00 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "Created with Gemini Nano Banana 2.1 on @GeminiApp",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "6d721e4d1265aa233c5348ced79cf5e627b90ca816870b10c5cbe1c8c5deee6d",
+        "run_id": "a5a9fd14-b651-469b-a23d-e125c4115a02",
+        "raw_sha256": "4e365f82e12ea90c70fad32696084e337d2f76ec9429ae1f035631acff1cb0e4",
+        "result_media_ids": [
+          "2126609753207906304"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2128791440692228544-body-prompt",
+      "title": "Image prompt by @heathergreen",
+      "title_zh": "@heathergreen 分享的图片提示词",
+      "category": "other",
+      "prompt": "A vertical, wooden-framed picture frame with a white mat and blank center is centered on a plush, shaggy festive green armchair. The chair has black metal legs and is positioned in a dimly lit living room with dark green walls. In the background, a white Christmas tree with twinkle lights is visible alongside a bookshelf, a floor lamp, and a dark sofa, creating a cozy, moody holiday interior. A strand of white twinkle lights lies on the floor in front of the chair. The lighting is focused on the frame and the chair, highlighting the texture of the faux fur.\n@magnific",
+      "images": [
+        "/lab/media/prompts/blobs/7aa5187a0ac06adb0c732e4a9f569755c7a6851186f9428d632325139b173f0d.jpg"
+      ],
+      "author": "heathergreen",
+      "source_url": "https://x.com/heathergreen/status/2128791440692228544",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2128791440692228544",
+        "published_at": "Fri Dec 04 10:00:05 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "A cozy, moody Christmas mockup #promptshare for my fellow designers! 🎄 Perfect for showcasing holiday artwork, printable wall art, and illustrations in a warm, festive setting. Easily customize the colors and decor to suit your own designs. Mockup created with Nano Banana 2.1 and generated with #Magnific",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "07336d83be8ada847b87dd0e57528524ad4588168502f196dab347628a4396c6",
+        "run_id": "bb3387c5-23d6-458e-964f-4f6c8e949068",
+        "raw_sha256": "72b4b5645ccc1e0282326e3e7856181139430eb34115baa22d89d29efcea3763",
+        "result_media_ids": [
+          "2128425412581584896"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2128865961272893905-body-prompt",
+      "title": "Nano Banana 2.1 work by @Nartmove",
+      "title_zh": "@Nartmove 的 Nano Banana 2.1 作品",
+      "category": "other",
+      "prompt": "",
+      "images": [
+        "/lab/media/prompts/blobs/b039b3b4cb5533cc88d5b3b76af048f965598d56f69a47c684bc2a63746ac518.jpg",
+        "/lab/media/prompts/blobs/322bb562a46445afc8a4c2eb7f2f94bffd15edb6458af89222f4977836ce7ee3.jpg",
+        "/lab/media/prompts/blobs/187e299fc86f3d37ee447a0d2b3e86a4d9094028a808fc22b99f423c7eb3d985.jpg",
+        "/lab/media/prompts/blobs/08d72b403e4efce80d2260e2ca830ab23241bfb9a9979d38936af1b91b1d1687.jpg"
+      ],
+      "author": "Nartmove",
+      "source_url": "https://x.com/Nartmove/status/2128865961272893905",
+      "via": "x-direct",
+      "has_slots": false,
+      "prompt_unavailable": true,
+      "provenance": {
+        "type": "x",
+        "post_id": "2128865961272893905",
+        "published_at": "Fri Dec 04 14:56:12 +0000 2026",
+        "prompt_source": "none",
+        "model_claim": "• Nano Banana 2.1: 13.26%. Look behind the hook: there’s what appears to be a second strand.",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "none-single-v3",
+        "source_text_sha256": "2db07607bdaac8e2fad2ca5b3d7b15f26282ab382616569cbd0fede9e3f6aeb7",
+        "run_id": "e459d97f-2c29-40db-aca7-915e285c99f3",
+        "raw_sha256": "a973d2a964e6b45d85e07340d3eaba4337417d71bdaba4fdaa8d96038073aac0",
+        "result_media_ids": [
+          "2128865950669623296",
+          "2128865950682218496",
+          "2128865950673883136",
+          "2128865950661238784"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed: the author showed a Nano Banana 2.1 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.",
+          "zh-CN": "自动收录：作者展示了 Nano Banana 2.1 的结果但未公开提示词。模型归属依据作者声明；SandBase 尚未复跑此示例。 作者未公开提示词，仅作为作品示例展示。"
+        }
+      }
+    },
+    {
+      "id": "2129128139645210827-body-prompt",
+      "title": "Image prompt by @pictsbyai",
+      "title_zh": "@pictsbyai 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "A candid three-quarter street style photograph captures an adult man in his late 20s to early 30s with a trimmed beard and medium-length dirty blonde hair swept back to ear-level and his nape, held by black sunglasses resting on his head with a natural matte texture and slight flyaways. Dressed in an unbuttoned pale sky-blue striped shirt with rolled sleeves, gold necklaces, high-waisted charcoal slate pleated trousers, and a black leather belt, he leans left at a 45-degree angle against a subway pillar in the center-left of the frame, gazing confidently off-camera to the right with relaxed eyebrows and a subtle closed smile. His arms are crossed casually at his chest, with his relaxed right hand resting over his left upper arm showing gold rings on his ring and pinky fingers, while his left hand is tucked beneath his right forearm with a yellow-gold bracelet at the wrist. He leans against a weathered, two-tone painted steel NYC subway support column in the left foreground, featuring rough, scuffed dark forest green paint on the lower half, patchy textured warm beige paint with layered drips on the upper half. Beneath him stretches a muted gray grid-tiled platform bordered diagonally by a worn, bright safety-yellow bumpy tactile warning strip, while a worn stainless-steel subway car blurs horizontally across the midground and right background, its illuminated windows casting a green-yellow interior glow. Soft, moderately directional overhead fluorescent station lighting illuminates the scene with neutral temperature and medium contrast, preserving highlights on his forehead, cheekbones, shirt shoulders, and the metallic train while casting short, soft gray shadows beneath his arms, neck, and the pillar, softened by ambient fill bounced from the train windows and tiled floor. The split-complementary palette of brushed silver gray, charcoal slate, pale sky blue, forest green, and safety yellow establishes a sophisticated yet gritty urban commute atmosphere, shot straight-on with a 50mm lens at f/2.8, 1/30s shutter speed, and ISO 800, yielding slightly soft sharpness, moderate low-light digital grain, lifted shadows, warm skin tones, and dynamic background motion blur, framed in a 3:4 vertical aspect ratio.",
+      "images": [
+        "/lab/media/prompts/blobs/1a98525b6b38e6a82f55a3e4be47cfa46f9e5d715245289ecc02444f6a7ea7e7.jpg"
+      ],
+      "author": "pictsbyai",
+      "source_url": "https://x.com/pictsbyai/status/2129128139645210827",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2129128139645210827",
+        "published_at": "Sat Dec 05 08:18:00 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "Created with Gemini Nano Banana 2.1 on @GeminiApp",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "6a0ee9ca194ae1d07b7a13e1524cebc3ebd5e000bb1216ea47327b800641dc56",
+        "run_id": "17441dad-c390-4581-9a1f-eb682b52e3e1",
+        "raw_sha256": "25b38a75040307f9bdbd48a9d38d02c457e0cff0a7a2ce0ad48c141a940a99b2",
+        "result_media_ids": [
+          "2126609873995505664"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2129490527280066579-body-prompt",
+      "title": "Image prompt by @pictsbyai",
+      "title_zh": "@pictsbyai 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "A full-body realistic digital photograph captures a young tanned man centered in a manicured Mediterranean villa garden, standing straight-on with his weight shifted slightly to his left leg and level shoulders. He has short-to-medium dark brown curly hair cropped to his upper ears with a natural matte finish, uneven curls, light flyaways, and a light mustache, wearing a tucked-in deep burgundy button-down shirt with rolled sleeves and undone top buttons, jet-black pleated wide-leg trousers, glossy black loafers, and a silver wristwatch. His face holds a confident, posed neutral expression with a closed mouth, relaxed eyebrows, and a direct gaze, while both hands rest casually inside his trouser pockets. He stands on a light warm gray angular V-shaped gravel path edged with small stones, framed symmetrically by thriving trimmed boxwood hedges bordering medium green lawn panels in the midground. Behind him, a Canary Island date palm with dense golden-lit fronds rises at center, flanked by a tall dark green Italian cypress on the left, pristine white-cushioned outdoor lounge chairs partially obscured by foliage on the right, and sparsely wooded rolling Mediterranean hills beneath a clear blue sky. Natural late-afternoon sunlight casts soft, diffused open-sky fill over the shaded subject with short, soft gray shadows underneath, while warm low-angle golden light illuminates the treetops, distant hills, leather shoes, and silver watch in a complementary palette of deep burgundy, jet black, garden green, sky blue, warm gravel gray, and golden ochre. Captured with a 26mm equivalent smartphone lens at f/1.8 from an eye-level perspective, the Mediterranean lifestyle portrait features a deep depth of field, slightly soft sharpness, low-to-moderate digital noise, and minimal post-processing with slight highlight warmth, framed in a 9:16 vertical aspect ratio.",
+      "images": [
+        "/lab/media/prompts/blobs/b612e5cb558373ce48378a3065a6ca8a8f40d500b4c58a734019904a43404e53.jpg"
+      ],
+      "author": "pictsbyai",
+      "source_url": "https://x.com/pictsbyai/status/2129490527280066579",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2129490527280066579",
+        "published_at": "Sun Dec 06 08:18:00 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "Created with Gemini Nano Banana 2.1 on @GeminiApp",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "aae38aec787b92a82b7311172d9fb2c3f89170d019563086f4fde10797cdf8f4",
+        "run_id": "bc791f69-732f-411c-814e-fbd662307928",
+        "raw_sha256": "77e20bb870f5e09d2eb6d4ed8cb35c3e1102f7b4a6b7aa88fe70ddfaace48a17",
+        "result_media_ids": [
+          "2126610059664707584"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2129576594909925655-body-prompt",
+      "title": "Image prompt by @heathergreen",
+      "title_zh": "@heathergreen 分享的图片提示词",
+      "category": "other",
+      "prompt": "glittery 3D winter wonderland illustration, Santa standing among snow-laden evergreen trees in a serene snowy forest, a small bunny nestled at his feet and a delicate bird perched in his open palm. Twinkling snowflakes and sparkling frost, cozy festive details, soft magical glow, rich icy blues and warm reds, polished dimensional textures, whimsical storybook charm, beautifully balanced composition.",
+      "images": [
+        "/lab/media/prompts/blobs/dae5ac27f77636beefc1b58fa5d3404fdc5609a0a97b32be91a2c00ae70ee4bb.jpg"
+      ],
+      "author": "heathergreen",
+      "source_url": "https://x.com/heathergreen/status/2129576594909925655",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2129576594909925655",
+        "published_at": "Sun Dec 06 14:00:00 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "#promptshare with Nano Banana 2.1 and generated with @magnific #magnific",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "2a3775804d930169318424eabaf62d27406a4f324f0f51cf5b43031290293d85",
+        "run_id": "e55363f2-b23d-4225-b4c3-cdf8de68f430",
+        "raw_sha256": "6cd5c80c90e9d8139d86470b0b77e6990e0ad7d04fbfa3bcd1840d31de359254",
+        "result_media_ids": [
+          "2128842955758637056"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2129593358083596628-body-prompt",
+      "title": "Nano Banana 2.1 work by @nobtan_x25",
+      "title_zh": "@nobtan_x25 的 Nano Banana 2.1 作品",
+      "category": "other",
+      "prompt": "",
+      "images": [
+        "/lab/media/prompts/blobs/54063d2e21b6fce2f17cbaa38618c998afcd24c19eb989785d7a734a5fd26bd4.jpg",
+        "/lab/media/prompts/blobs/fe306a50d70ecdef306781feb638a0cc450d292fd4424b3703375b5e00ad2142.jpg",
+        "/lab/media/prompts/blobs/d5ca32304aab19659c438c1f3485906a66b39e447fc4e4646aeed6e26fd79c74.jpg"
+      ],
+      "author": "nobtan_x25",
+      "source_url": "https://x.com/nobtan_x25/status/2129593358083596628",
+      "via": "x-direct",
+      "has_slots": false,
+      "prompt_unavailable": true,
+      "provenance": {
+        "type": "x",
+        "post_id": "2129593358083596628",
+        "published_at": "Sun Dec 06 15:06:37 +0000 2026",
+        "prompt_source": "none",
+        "model_claim": "Flow Nano Banana 2.1",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "none-single-v3",
+        "source_text_sha256": "404ab1770cdfca842ffa29b40f3fedbbb037b0ede4fc0ae9997b1c78fcca18a5",
+        "run_id": "6123bda5-57e4-40d9-911f-8d42a580e562",
+        "raw_sha256": "c2e3130893b86df2cf18ddfd104bce81c399065650ce3493812856ea0f09f56f",
+        "result_media_ids": [
+          "2129593342224945152",
+          "2129593347694342144",
+          "2129593353373368320"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed: the author showed a Nano Banana 2.1 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.",
+          "zh-CN": "自动收录：作者展示了 Nano Banana 2.1 的结果但未公开提示词。模型归属依据作者声明；SandBase 尚未复跑此示例。 作者未公开提示词，仅作为作品示例展示。"
+        }
+      }
+    },
+    {
+      "id": "2129860288295981442-body-prompt",
+      "title": "Image prompt by @pictsbyai",
+      "title_zh": "@pictsbyai 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "A young man stands centered in a medium street-style portrait, facing the camera with level shoulders and his arms bent back at the waist in a confident, posed stance, looking off-camera with a neutral expression and relaxed brows. He has dark brown-black slicked-back hair with short tapered sides, a glossy wet-look finish, subtle natural wave, and light flyaways at the temples, wearing an open olive-brown suede jacket over a chunky off-white ribbed knit Henley sweater with dark buttons, a brown belt, and white jeans. He stands on weathered charcoal-gray cobblestones in SoHo, New York City, flanked by a white Honda SUV on the mid-left and a glossy crimson Toyota sedan on the bottom-right, with a metal utility hatch at the bottom-left and a pedestrian walking along the sidewalk behind him. Rising in the sharp background is an aged, matte warm-cream cast-iron and painted masonry building featuring ornate columns, tall windows, dark doorways, an upper-left air conditioning unit and dominant white metal fire escapes. Bright, warm 45-degree afternoon sunlight casts hard-edged, deep black shadows across the facade and beneath the parked cars, while ambient street fill softens shadows on the subject and highlights catch the right side of his face, the SUV hood, and the cream architecture, creating a sophisticated, sunlit editorial mood in an analogous palette of warm cream, olive brown, charcoal gray, off-white, and crimson accents. Captured as a tack-sharp, realistic digital photograph from a slight low angle on a 35mm lens at f/5.6, 1/500s, and ISO 100 with deep depth of field, warm color grading, preserved highlights, and deepened blacks, framed in a 3:4 portrait aspect ratio.",
+      "images": [
+        "/lab/media/prompts/blobs/8bf9b9c37b4d52299f2e76545e8163972fa23716ddda96fcf6cfdaf486974475.jpg"
+      ],
+      "author": "pictsbyai",
+      "source_url": "https://x.com/pictsbyai/status/2129860288295981442",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2129860288295981442",
+        "published_at": "Mon Dec 07 08:47:18 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "Created with Gemini Nano Banana 2.1 on @GeminiApp",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "de04c449e0830bda308887b33830ea3c4bf83818da93618c1308a3a01d1b1ee1",
+        "run_id": "11aa804c-8d1b-4f1f-b284-cb414fe00423",
+        "raw_sha256": "8dac5a25c52a4dc8d81865ddf183ceb9e62973f7e908ead2932ca9837d6fd74a",
+        "result_media_ids": [
+          "2129860271770382337"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2130184563087347898-body-prompt",
+      "title": "Image prompt by @hakmgpt",
+      "title_zh": "@hakmgpt 分享的图片提示词",
+      "category": "other",
+      "prompt": "A spectacular vintage screen-print illustration of a tall colorful lighthouse standing alone on a dark rocky island in a vast nighttime ocean. The lighthouse has geometric blocks of cream, hot pink, yellow and cobalt blue, with a dark blue roof. Its powerful yellow beam sweeps across the sky in a huge curved arc. Deep blue ocean with stylized white waves fills the bottom of the image. Dense halftone dots cover every surface, with rough paper texture and imperfect ink registration. Limited retro CMYK palette, flat graphic shapes, 1970s children's storybook screen-print aesthetic, mysterious and magical atmosphere, no text, 16:9.",
+      "images": [
+        "/lab/media/prompts/blobs/6dd3fbc526c3eee38f630346d3b2c12c5449f99f4070bf7b570758004393f903.jpg"
+      ],
+      "author": "hakmgpt",
+      "source_url": "https://x.com/hakmgpt/status/2130184563087347898",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2130184563087347898",
+        "published_at": "Tue Dec 08 06:15:51 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "Tested it on Arena under the name gemini-nano-banana-2.1",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "816ee19062c0998a62f13c645b1b0e1402e9e475f51f143f8d9d1699daf734ac",
+        "run_id": "c107c000-b5b0-437f-8ea5-ad2eb86ce3e6",
+        "raw_sha256": "6397800c0cd30306b25de2edb45a36c8ce4c3e38242fa8237e52fe6456577163",
+        "result_media_ids": [
+          "2130184552878366720"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    },
+    {
+      "id": "2130215302864498943-body-prompt",
+      "title": "Image prompt by @pictsbyai",
+      "title_zh": "@pictsbyai 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "Centered in a medium street-style portrait from the mid-thigh up, a young man stands upright facing the camera directly with level shoulders and a slight casual lean. He has medium-short, wavy dark brown hair reaching his ear-tops and nape, styled with an off-center natural part, matte finish, and loose flyaways. Behind slim silver-framed dark oval sunglasses, he holds a confident, guarded gaze with relaxed eyebrows and a closed, neutral mouth. He wears an open oversized charcoal gray-brown double-breasted blazer with faint plaid over a crisp white crew-neck t-shirt, paired with a dark brown leather belt, washed blue jeans, and a gold link watch on his left wrist, with both relaxed hands tucked into his front jeans pockets and thumbs resting along the rims. Positioned closely against an outdoor Milanese street backdrop, he stands in front of a vertically ribbed, cool industrial gray corrugated metal garage shutter showing minor scuffs, vertical seams, and light dust near the base, flanked on the far right by a white painted concrete wall corner. Soft, diffused natural daylight from an overcast sky illuminates the scene evenly from above and the front, creating low-to-medium contrast with soft gray shadows under his chin and within the blazer folds, preserved highlights across his shirt, cheekbones, gold watch, and metal ridges, and a cool-neutral palette accented by signal red. Captured as a tack-sharp digital photograph in a 1990s minimalist European editorial style using a 35mm or 50mm lens at f/5.6 to f/8 for deep focus, it features minimal digital noise, natural skin tones, and subtle neutral-cool post-processing, framed in a 4:5 aspect ratio.",
+      "images": [
+        "/lab/media/prompts/blobs/bd089c1567eb724d256479bd72c94ed5ea25911a64177ca5098cff202178339a.jpg"
+      ],
+      "author": "pictsbyai",
+      "source_url": "https://x.com/pictsbyai/status/2130215302864498943",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2130215302864498943",
+        "published_at": "Tue Dec 08 08:18:00 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "Created with Gemini Nano Banana 2.1 on @GeminiApp",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "fc5bc3cefc2de98520ed64393ec800dc2ecf809e07090665a6e8fe7e65639cf0",
+        "run_id": "080e8a25-81d4-4342-8327-374082bcdd8c",
+        "raw_sha256": "7a24956f5cc7a47611eded830c4aaafc746ed02556169ac5766be7c9416f11e7",
+        "result_media_ids": [
+          "2129981596258209792"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
+        }
+      }
+    }
+  ]
+}
