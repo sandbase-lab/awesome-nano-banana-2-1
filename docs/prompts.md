@@ -1049,3 +1049,13 @@ Automatically indexed: the author showed a Nano Banana 2.1 result but did not sh
 Automatically indexed: the author showed a Nano Banana 2.1 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.
 
 **Work example: no prompt shared by the author.**
+
+## [Image prompt by @pictsbyai](https://www.sandbase.ai/lab/prompts/nano-banana-2-1/2130940079115837835-body-prompt)
+
+[@pictsbyai](https://x.com/pictsbyai/status/2130940079115837835)
+
+Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.
+
+```text
+A low-angle nocturnal medium portrait of a young adult male standing centered in the lower frame, wearing a charcoal-black leather zip jacket over a dark collared quarter-zip top, with short dark brown-black hair tapered into a fade above the ears and fuller wavy volume reaching mid-forehead with natural flyaways and a matte finish. Standing with level shoulders facing the camera, he turns his head into a near-profile to the left with a serious, neutral closed-mouth expression, relaxed eyebrows, and eyes gazing upward and away, while both hands rest casually inside his front jacket pockets. Beyond a worn dark horizontal metal railing and a weathered rounded stone bollard in the foreground, a historic urban archaeological site in Rome unfolds across dark olive-green grass scattered with stone rubble, where weathered ancient Roman stone columns braced with metal support wires rise on both sides before an aged, rough matte terracotta-brown exposed brick retaining wall with arched recesses, topped by silhouetted Italian stone pine trees (Pinus pinea) and the towering, pristine warm-ivory marble colonnades, pediment, and rooftop bronze statues of the Altare della Patria. Dramatic, high-contrast low-key artificial lighting from ground floodlights and soft urban ambient fill mixes warm golden and cool white tones upward across the ruins and grass, catching specular highlights on his leather jacket, cheek, and nose while leaving the upper night sky and foliage in pitch-black, soft-edged shadows for a quiet, sophisticated, and mysterious atmosphere. Captured as realistic, minimally processed handheld night digital photography on a 26mm equivalent smartphone lens at f/1.8, ISO 1600, and 1/15s with a deep depth of field, slightly soft sharpness, and moderate shadow grain, framed in a 3:4 vertical aspect ratio.
+```

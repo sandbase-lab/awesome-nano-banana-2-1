@@ -1,6 +1,6 @@
 {
   "slug": "nano-banana-2-1",
-  "synced_at": "2026-12-09T21:13:39.793Z",
+  "synced_at": "2026-12-10T21:12:43.486Z",
   "sources": [
     {
       "key": "x-direct",
@@ -12,7 +12,7 @@
   ],
   "categories": {
     "other": 40,
-    "portrait": 25
+    "portrait": 26
   },
   "items": [
     {
@@ -2415,6 +2415,41 @@
         "note": {
           "en": "Automatically indexed: the author showed a Nano Banana 2.1 result but did not share the prompt. Model attribution follows the author; SandBase has not rerun this example. The author did not share the prompt; shown as a work example only.",
           "zh-CN": "自动收录：作者展示了 Nano Banana 2.1 的结果但未公开提示词。模型归属依据作者声明；SandBase 尚未复跑此示例。 作者未公开提示词，仅作为作品示例展示。"
+        }
+      }
+    },
+    {
+      "id": "2130940079115837835-body-prompt",
+      "title": "Image prompt by @pictsbyai",
+      "title_zh": "@pictsbyai 分享的图片提示词",
+      "category": "portrait",
+      "prompt": "A low-angle nocturnal medium portrait of a young adult male standing centered in the lower frame, wearing a charcoal-black leather zip jacket over a dark collared quarter-zip top, with short dark brown-black hair tapered into a fade above the ears and fuller wavy volume reaching mid-forehead with natural flyaways and a matte finish. Standing with level shoulders facing the camera, he turns his head into a near-profile to the left with a serious, neutral closed-mouth expression, relaxed eyebrows, and eyes gazing upward and away, while both hands rest casually inside his front jacket pockets. Beyond a worn dark horizontal metal railing and a weathered rounded stone bollard in the foreground, a historic urban archaeological site in Rome unfolds across dark olive-green grass scattered with stone rubble, where weathered ancient Roman stone columns braced with metal support wires rise on both sides before an aged, rough matte terracotta-brown exposed brick retaining wall with arched recesses, topped by silhouetted Italian stone pine trees (Pinus pinea) and the towering, pristine warm-ivory marble colonnades, pediment, and rooftop bronze statues of the Altare della Patria. Dramatic, high-contrast low-key artificial lighting from ground floodlights and soft urban ambient fill mixes warm golden and cool white tones upward across the ruins and grass, catching specular highlights on his leather jacket, cheek, and nose while leaving the upper night sky and foliage in pitch-black, soft-edged shadows for a quiet, sophisticated, and mysterious atmosphere. Captured as realistic, minimally processed handheld night digital photography on a 26mm equivalent smartphone lens at f/1.8, ISO 1600, and 1/15s with a deep depth of field, slightly soft sharpness, and moderate shadow grain, framed in a 3:4 vertical aspect ratio.",
+      "images": [
+        "/lab/media/prompts/blobs/fbc2f6bdbaf8df9b95138ce6ca19c8700a9e2c5f008f981c39e24b1851868637.jpg"
+      ],
+      "author": "pictsbyai",
+      "source_url": "https://x.com/pictsbyai/status/2130940079115837835",
+      "via": "x-direct",
+      "has_slots": false,
+      "provenance": {
+        "type": "x",
+        "post_id": "2130940079115837835",
+        "published_at": "Thu Dec 10 08:18:00 +0000 2026",
+        "prompt_source": "post-body",
+        "model_claim": "Created with Gemini Nano Banana 2.1 on @GeminiApp",
+        "model_variant": null,
+        "reproduced": false,
+        "review_method": "post-body-single-v3",
+        "source_text_sha256": "62428cdfe678c07973d6aa8c2997c83997a816bf229a6ab9c3d4f312271c6edb",
+        "run_id": "b54d0ed0-d114-45df-8955-fcbf6a8de603",
+        "raw_sha256": "591ea114bcc0bb56ad9e4512c2d64156563c84de9744db22b3d2ca8d554f9284",
+        "result_media_ids": [
+          "2129981854870634496"
+        ],
+        "input_media_ids": [],
+        "note": {
+          "en": "Automatically indexed from a photo/GIF post with an explicit prompt. Model attribution follows the author. Variant and settings unspecified; SandBase has not rerun this example.",
+          "zh-CN": "依据图片/GIF与明确标注的提示词自动收录，模型归属依据作者声明；变体及参数未注明；SandBase 尚未复跑此示例。"
         }
       }
     }
